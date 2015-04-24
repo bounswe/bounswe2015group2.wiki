@@ -16,12 +16,15 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 * [User Scenarios]()
 * [Use Cases]()
 * [Test Cases]()
+
 # Mockups
 * [Web Mockups]()
 * [Mobile Mockups]()
+
 # Diagrams
 * [Sequence Diagrams]()
 * [Class Diagram]()
+
 # Meeting Notes
 * [Meeting 10 - Week 6 (27.03.2015)]()
 * [Meeting 9 - Week 6 (25.03.2015)]()
