@@ -22,7 +22,7 @@ It was the report of meeting held in March 4th,2015.
       * Background
       * Glossary
   * Requirements: Mert, Mustafa Taha, Ozan, Onur Eken
-While you are working on the assignments please read the detailed assignment from [https://piazza.com/class/i5pbxkrwyq0741?cid=66 here]
+While you are working on the assignments please read the detailed assignment from [here](https://piazza.com/class/i5pbxkrwyq0741?cid=66)
   * Decided to use Google Docs to write and edit simultaneously documents. 
   * Decided to use Google Hangouts as an online communication channel.
   * In-group deadline for the individual tasks was arranged. (Due to March 7th, 23:59)
