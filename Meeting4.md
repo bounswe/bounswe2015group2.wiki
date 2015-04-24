@@ -42,4 +42,4 @@ Below you can see the teams:
   * Mobile Mock-up Team: Mustafa Taha Koçyiğit, Ozan Mahir Yıldırım, Uğur Tombul
 
 **Our Timeline**
-https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/10356717_10153144070442970_8722835162465885231_n.jpg?oh=744689336e1c5ff5d16449a27148089e&oe=5572A818&__gda__=1437963597_0da76f5cf9634a9b2135f5b1bd3c1d81
+![](https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/10356717_10153144070442970_8722835162465885231_n.jpg?oh=744689336e1c5ff5d16449a27148089e&oe=5572A818&__gda__=1437963597_0da76f5cf9634a9b2135f5b1bd3c1d81)
