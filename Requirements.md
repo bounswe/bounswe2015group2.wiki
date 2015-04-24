@@ -46,7 +46,7 @@ This project is an awareness tool and nutritional assistant for its users while 
  * 1.1. Unregistered Users
    * 1.1.1. Individuals shall be able to do search with advanced search options with tags including location of the restaurant, meals, and ingredients (e.g. carbohydrate level, fat level, protein level, vitamin level, mineral level etc.)
    * 1.1.2 Individuals shall be able to search for consumers, providers, recipes and menus.
- * 1.2. Registered Users
+* 1.2. Registered Users
    * 1.2.1. Individuals
      * 1.2.1.1. Registered individuals shall be able to do the functionalities of unregistered users stated with 1.1.1 and 1.1.2 items. 
      * 1.2.1.2. Individuals shall be provided with filtered results according to their preferences when they make a search.
