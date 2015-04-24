@@ -1,0 +1,54 @@
+Welcome to the bounswe2015group2 wiki!
+
+This is a Google Code page for the course CMPE 352 taught in Boğaziçi University. We are Group 2.
+# Project Description
+
+[[http://www.kosherhomeschool.org/wp-content/uploads/2015/01/aa-kids-healthy-eat.jpg]]
+
+In today's world, we are provided with a wide range of foods not only by food provider companies, but also by lots of restaurants, cafes etc. But, we can't decide what to eat or what to cook because we have little information about nutrients of a food. In order to come up with a solution to this problem, we are going to develop a crowd sourcing application linking the food providers and consumers of food based on healthy data.
+
+This project is an **awareness tool** and **nutritional assistant** for its users while linking them according to their **food social network**.
+
+# Project Documents
+* [User Stories]()
+* [Domain Analysis]()
+* [Requirements]()
+* [User Scenarios]()
+* [Use Cases]
+* [Test Cases]()
+# Mockups
+* [Web Mockups]()
+* [Mobile Mockups]()
+# Diagrams
+* [Sequence Diagrams]()
+* [Class Diagram]()
+# Meeting Notes
+* [Meeting 10 - Week 6 (27.03.2015)]()
+* [Meeting 9 - Week 6 (25.03.2015)]()
+* [Meeting 8 - Week 6 (25.03.2015)]()
+* [Meeting 7 - Week 5 (20.03.2015)]()
+* [Meeting 6 - Week 5 (18.03.2015)]()
+* [Meeting 5 - Week 5 (16.03.2015)]()
+* [Meeting 4 - Week 4 (13.03.2015)]()
+* [Meeting 3 - Week 3 (04.03.2015)]()
+* [Meeting 2 - Week 3 (02.03.2015)]()
+* [Meeting 1 - Week 1 (16.02.2015)]()
+
+# Research Topics
+* [Building Android Application]()
+* [Crowd Sourcing]()
+* [Semantic Tagging and Searching]()
+
+# Team Members
+* [Behlülcan Mert Çotuk]()
+* [Mehmet Eren Söğüt]()
+* [Murat Cenk Batman]()
+* [Murat Sinan Açlan]()
+* [Mustafa Onur Eken]()
+* [Mustafa Taha Koçyiğit]()
+* [Onur Neşvat]()
+* [Ozan Mahir Yıldırım]()
+* [Serhat İlbey]()
+* [Sıla Güler]()
+* [Uğur Tombul]()
+* [Öykü Yılmaz]()
