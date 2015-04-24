@@ -6,9 +6,9 @@ This page includes scenarios of "Acıktım" project.
  * **User group** : Sportive people who are very cautious on their diet. 
 ### Personal Background: 
  Mustafa Yılmaz is from İstanbul, Turkey and 21 years old. He is an exchange student at Oxford University, studying Sociology. He works-out in school gym regularly and he pursues a healthy diet concentrated on fibre, fruit, low-fat based meals. He has no idea about Acıktım.
- ### Pre-Scenario: 
+### Pre-Scenario: 
  Mustafa will go to gym in 1 hour, so he wants a fruit based natural drink which be done pretty quickly to freshen himself up just before workout. He googles “fruit smoothie recipes” and finds Acıktım.com. On home page without registrating, He searches for “banana smoothie” and adds “. On the restrictions he chooses “preparetion time: short, fat: low, type: drink”. 
- ### Actions: 
+### Actions: 
  1. Mustafa does not registrate at first
  2. Near search bar, Mustafa adds preparation time tag ‘short’
  3. Near search bar, Mustafa adds ingredients tag ‘low-fat’
@@ -22,15 +22,15 @@ This page includes scenarios of "Acıktım" project.
  11. Then he gaves the 5 star to the smoothie he just enjoyed, and he leaves a comment as well.
  12. He follows “Oya”, closes web-page and goes to gym.
 
- ## SCENARIO 2 =
+## SCENARIO 2 =
  * **Person** : Başak Tamgacı (A Registered User)
  * **Task** : Check nutritional chart of an order from a restaurant
  * **User group** : Regular people who do not want to get fat
- ### Personal Background: 
+### Personal Background: 
  Başak Tamgacı is from Ankara, Turkey and 20 years old. She studies Psychology at Boğaziçi University and lives at Superdorm. She is sort of a gourmet. She likes to taste peculiar, bizarre foods. She is not a enthusiastic “healthy food” warrior but she would like to keep her form for summer.
- ### Pre-Scenario: 
+### Pre-Scenario: 
  One day she is preparing for a mid-term in her room alone. She gets hungry, and decides to order food from a restaurant called “Limonata”. She wants her food not to have extreme-amount of carbohydrate. The idea to check this restaurant on Acıktım pops into her mind.
- ### Actions:   
+### Actions:   
  1. She opens Acıktım.com, writes her e-mail address and password and logs into the website 
  2. She searches the restaurant’s name on the search bar
  3. Luckily the restaurant indeed have a verified account on Acıktım.
@@ -45,15 +45,15 @@ This page includes scenarios of "Acıktım" project.
  12. She starts to follow the restaurant to know when they introduce new meals.
  13. She leaves a positive comment on “Kholodets” item of the restaurant.
 
- ## SCENARIO 3 
+## SCENARIO 3 
  * **Person** : Burak Yılmaz (guest)
  * **Task** :  Search and find a recipe for a dinner of two
  * **User Group** : People who doesn’t know how to cook.
- ### Personal Background:  
+### Personal Background:  
  Burak Yılmaz is a football player in Galatasaray. He is 29 years old, lives with his wife in İstanbul. He likes to eat low-fat but delicious food. He barely knows how to cook.
- ### Pre-Scenario: 
+### Pre-Scenario: 
  He has a wife for 2 years and this night is their anniversery of marriage. Burak wants to surprise her wife by preparing a dinner for her because he doesn’t have much time to spend with her other days since he travels a lot for football matches. He wants to prepare a delicious food but also wants it healthy as possible since he is a football player. One of his friends offers him the Acıktım. This is his first time.
- ### Actions: 
+### Actions: 
  1. Burak enters the website as a guest.
  2. He realizes a search button and enters “dinner for two”.
  3. A list of results comes up but he doesn’t figure out which one to choose.
@@ -65,15 +65,15 @@ This page includes scenarios of "Acıktım" project.
  9. Then he wants to rate it but site informs that he has to login to rate.
  10. He gives up for rating and leaves the site.
 
- ## SCENARIO 4 =
+## SCENARIO 4 =
  * **Person** : Kaya Akıncı (A Guest User )
  * **Task** : Check if some specific foods contain gluten or not
  * **User group** : People with allergies to some specific ingredients.
- ### Personal Background: 
+### Personal Background: 
  Kaya Akıncı is 38 years old and from İzmir, Turkey. Last year he found out that he has allergy to a protein group called “gluten” which is mainly contained in wheat. Therefore he always needs to be careful at what he is eating.
- ### Pre-Scenario: 
+### Pre-Scenario: 
  One day he is in bus and he is going to home. He knew that there was “Altın Günü” at home today, so he’s excited to eat food that is prepared for “Altın Günü”. Then he notices that they probably contain gluten because of they are mostly “Börek”. 10 minutes after, while he was checking Twitter he sees an hashtag telling how versatile and awesome Acıktım.com is. He immediately goes to Google Play Store on his phone, searches and downloads Acıktım.
- ### Actions:  
+### Actions:  
  1. He opens the mobile application, he sees the home page and log in form, the app looks pretty neat !
  2. He creates and account and confirms via e-mail 
  3. He opens the app again and by using side menu he navigates to his profile page
@@ -88,15 +88,15 @@ This page includes scenarios of "Acıktım" project.
  12. He goes to his profile page and adds “gluten-free” tag to his preferred restrictions list.
  13. When he arrives at home, wife surprises him with gluten-free “börek”s, they taste amazing!
 
- ## SCENARIO 5
+## SCENARIO 5
  * **Person** : Mehmet Yaşin(registered user)
  * **Task** : Writing comments about foods mobile
  * **User Group** : Gourmets who love food
- ### Personal Background: 
+### Personal Background: 
  Mehmet Yaşin is a journalist and a gourmet who has a tv show about ethnic cuisine of anatolia. He is an experienced user who writes comments about foods on Acıktım.com and gets many likes.
- ### Pre-Scenario: 
+### Pre-Scenario: 
  Mehmet visits Trabzon for his TV show episode and tastes some traditional food in a local restaurant. He learns that the restaurant has an institutional account at Acıktım.com. He likes the “Kuşbaşılı Kaşarlı Pide” so much that he wants to rate and comment the food immediately.
- ### Actions: 
+### Actions: 
  1. Mehmet opens the Acıktım in his mobile phone.
  2. He searches the restaurant.
  3. He finds the “Kuşbaşılı Kaşarlı Pide” in the profile of the restaurant.
@@ -104,15 +104,15 @@ This page includes scenarios of "Acıktım" project.
  5. He writes a good comment about its taste and also adds a photo of himself with the food in the comment.
  6. 1 hour later he checks his comments and sees he got 20 upvotes for his comment from who are following his account.
 
- ## SCENARIO 6 
+## SCENARIO 6 
  * **Person** : Mutfak(Institution)
  * **Task** : Uploading daily menu
  * **User Group** : Institutions who have daily menus
- ### Personal Background: 
+### Personal Background: 
  Mutfak is a small restaurant around Boğaziçi University. It provides homemade foods to its customers and has daily menus.
- ### Pre-Scenario: 
+### Pre-Scenario: 
  Mutfak's employee Aslı is responsible for updating daily menus of Mutfak everyday. She has gone working at morning and learned the menu of the day. Now she needs to put it on the profile of the institution so their followers can see it.
- ### Actions: 
+### Actions: 
  1. Aslı log ins to the system as Mutfak(institution).
  2. Clicks profile section.
  3. Selects upload menu of the day.
