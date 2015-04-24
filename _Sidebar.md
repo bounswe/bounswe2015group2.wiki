@@ -1,5 +1,5 @@
 The guiding page of our project.
- * Home(https://github.com/bounswe2015group2/bounswe2015group2/wiki)
+ * [Home](https://github.com/bounswe2015group2/bounswe2015group2/wiki)
  * Project Documents
    * [User Stories]()
    * [Domain Analysis]()
