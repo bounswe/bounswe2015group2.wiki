@@ -4,26 +4,23 @@ This page includes scenarios of "Acıktım" project.
  * **Person** : Mustafa Yılmaz (A guest)
  * **Task** : Search and prepare a pre-workout energizer smoothie. 
  * **User group** : Sportive people who are very cautious on their diet.
-
-### Personal Background: 
+ Personal Background: 
  Mustafa Yılmaz is from İstanbul, Turkey and 21 years old. He is an exchange student at Oxford University, studying Sociology. He works-out in school gym regularly and he pursues a healthy diet concentrated on fibre, fruit, low-fat based meals. He has no idea about Acıktım.
-
-### Pre-Scenario: 
+ Pre-Scenario: 
  Mustafa will go to gym in 1 hour, so he wants a fruit based natural drink which be done pretty quickly to freshen himself up just before workout. He googles “fruit smoothie recipes” and finds Acıktım.com. On home page without registrating, He searches for “banana smoothie” and adds “. On the restrictions he chooses “preparetion time: short, fat: low, type: drink”. 
-
-### Actions: 
-1.  1. Mustafa does not registrate at first
-1.  2. Near search bar, Mustafa adds preparation time tag ‘short’
-1.  3. Near search bar, Mustafa adds ingredients tag ‘low-fat’
-1.  4. Near search bar, Mustafa adds food type tag ‘drink’
-1.  5. He gets a very popular food item for a banana-honey-milk shake.
-1.  6. He clicks on the item and sees the details such as “image”, “instructions”, “ingredients”, “comments”
-1.  7. He prepares the shake and drinks it with joy.
-1.  8. Before he closes the webpage he notices that this recipe is added there by his ex-gym-mate “Oya”
-1.  9. So he wants to rate this recipe 5 stars but he gets a notification telling that he needs to registrate to rate.
-1.  10. He decides to register to the website, he fills the form quickly, and confirms the account via e-mail
-1.  11. Then he gaves the 5 star to the smoothie he just enjoyed, and he leaves a comment as well.
-1.  12. He follows “Oya”, closes web-page and goes to gym.
+Actions: 
+1.  Mustafa does not registrate at first
+1.  Near search bar, Mustafa adds preparation time tag ‘short’
+1.  Near search bar, Mustafa adds ingredients tag ‘low-fat’
+1.  Near search bar, Mustafa adds food type tag ‘drink’
+1.  He gets a very popular food item for a banana-honey-milk shake.
+1.  He clicks on the item and sees the details such as “image”, “instructions”, “ingredients”, “comments”
+1.  He prepares the shake and drinks it with joy.
+1.  Before he closes the webpage he notices that this recipe is added there by his ex-gym-mate “Oya”
+1.  So he wants to rate this recipe 5 stars but he gets a notification telling that he needs to registrate to rate.
+1.  He decides to register to the website, he fills the form quickly, and confirms the account via e-mail
+1.  Then he gaves the 5 star to the smoothie he just enjoyed, and he leaves a comment as well.
+1.  He follows “Oya”, closes web-page and goes to gym.
 
 ## SCENARIO 2 =
  * **Person** : Başak Tamgacı (A Registered User)
