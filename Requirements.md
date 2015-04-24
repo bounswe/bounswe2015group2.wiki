@@ -43,30 +43,30 @@ This project is an awareness tool and nutritional assistant for its users while 
 ## Requirements
 
 * 1. User Requirements
- * 1.1. Unregistered Users
-   * 1.1.1. Individuals shall be able to do search with advanced search options with tags including location of the restaurant, meals, and ingredients (e.g. carbohydrate level, fat level, protein level, vitamin level, mineral level etc.)
-   * 1.1.2 Individuals shall be able to search for consumers, providers, recipes and menus.
-* 1.2. Registered Users
-   * 1.2.1. Individuals
-     * 1.2.1.1. Registered individuals shall be able to do the functionalities of unregistered users stated with 1.1.1 and 1.1.2 items. 
-     * 1.2.1.2. Individuals shall be provided with filtered results according to their preferences when they make a search.
-     * 1.2.1.3. Individuals shall be able to follow other users.
-     * 1.2.1.4. Individuals shall be able to comment each others posts.
-     * 1.2.1.5. Individuals shall be able to specify their food preferences, such as allergies, dietary restrictions, likes, dislikes.
-     * 1.2.1.6. Individuals shall see their preferred food.
-     * 1.2.1.7. Individuals shall be able to disable their preferences to make specific searches.
-     * 1.2.1.8. Individuals shall be able to add items of interest such as ingredients, ready food and recipes to their favorite recipes
-     * 1.2.1.9. Individuals shall be able to provide recipes.
-     * 1.2.1.10. Individuals shall be able to track their nutritional intake by providing a list of what they have eaten. 
-     * 1.2.1.11. Individuals shall be able to provide semantic tags for recipes.
-   * 1.2.2. Institutions
-     * 1.2.2.1. The Institutions account shall need a verification. 
-     * 1.2.2.2. Institutions shall have subtypes as canteens, cafeterias, restaurants
-     * 1.2.2.3. The Institutions shall give nutrition information about the food that they are serving.
-     * 1.2.2.4. Institutions shall be able to provide recipes.
-     * 1.2.2.5. Institutions  shall be able to publish menus linked to the nutritional information.
-     * 1.2.2.6. Institutions shall be able to follow other users.
-     * 1.2.2.7. Institutions shall be able to comment on other posts.
+  * 1.1. Unregistered Users
+    * 1.1.1. Individuals shall be able to do search with advanced search options with tags including location of the restaurant, meals, and ingredients (e.g. carbohydrate level, fat level, protein level, vitamin level, mineral level etc.)
+    * 1.1.2 Individuals shall be able to search for consumers, providers, recipes and menus.
+  * 1.2. Registered Users
+    * 1.2.1. Individuals
+      * 1.2.1.1. Registered individuals shall be able to do the functionalities of unregistered users stated with 1.1.1 and 1.1.2 items. 
+      * 1.2.1.2. Individuals shall be provided with filtered results according to their preferences when they make a search.
+      * 1.2.1.3. Individuals shall be able to follow other users.
+      * 1.2.1.4. Individuals shall be able to comment each others posts.
+      * 1.2.1.5. Individuals shall be able to specify their food preferences, such as allergies, dietary restrictions, likes, dislikes.
+      * 1.2.1.6. Individuals shall see their preferred food.
+      * 1.2.1.7. Individuals shall be able to disable their preferences to make specific searches.
+      * 1.2.1.8. Individuals shall be able to add items of interest such as ingredients, ready food and recipes to their favorite recipes
+      * 1.2.1.9. Individuals shall be able to provide recipes.
+      * 1.2.1.10. Individuals shall be able to track their nutritional intake by providing a list of what they have eaten. 
+      * 1.2.1.11. Individuals shall be able to provide semantic tags for recipes.
+    * 1.2.2. Institutions
+      * 1.2.2.1. The Institutions account shall need a verification. 
+      * 1.2.2.2. Institutions shall have subtypes as canteens, cafeterias, restaurants
+      * 1.2.2.3. The Institutions shall give nutrition information about the food that they are serving.
+      * 1.2.2.4. Institutions shall be able to provide recipes.
+      * 1.2.2.5. Institutions  shall be able to publish menus linked to the nutritional information.
+      * 1.2.2.6. Institutions shall be able to follow other users.
+      * 1.2.2.7. Institutions shall be able to comment on other posts.
 * 2. System Requirements
   * 2.1. Functional Requirements
     * 2.1.1. The System shall respond according to user preferences which it learns in time.
