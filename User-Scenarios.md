@@ -1,9 +1,9 @@
 This page includes scenarios of "Acıktım" project.
 
 ## SCENARIO 1
- * **Person** : Mustafa Yılmaz (A guest)
- * **Task** : Search and prepare a pre-workout energizer smoothie. 
- * **User group** : Sportive people who are very cautious on their diet.
+ * Person : Mustafa Yılmaz (A guest)
+ * Task : Search and prepare a pre-workout energizer smoothie. 
+ * User group : Sportive people who are very cautious on their diet.
 
 #### Personal Background: 
 Mustafa Yılmaz is from İstanbul, Turkey and 21 years old. He is an exchange student at Oxford University, studying Sociology. He works-out in school gym regularly and he pursues a healthy diet concentrated on fibre, fruit, low-fat based meals. He has no idea about Acıktım.
@@ -26,9 +26,9 @@ Mustafa will go to gym in 1 hour, so he wants a fruit based natural drink which 
 1.  He follows “Oya”, closes web-page and goes to gym.
 
 ## SCENARIO 2 =
- * **Person** : Başak Tamgacı (A Registered User)
- * **Task** : Check nutritional chart of an order from a restaurant
- * **User group** : Regular people who do not want to get fat
+ * Person : Başak Tamgacı (A Registered User)
+ * Task : Check nutritional chart of an order from a restaurant
+ * User group : Regular people who do not want to get fat
 
 #### Personal Background: 
 Başak Tamgacı is from Ankara, Turkey and 20 years old. She studies Psychology at Boğaziçi University and lives at Superdorm. She is sort of a gourmet. She likes to taste peculiar, bizarre foods. She is not a enthusiastic “healthy food” warrior but she would like to keep her form for summer.
@@ -52,9 +52,9 @@ One day she is preparing for a mid-term in her room alone. She gets hungry, and 
 1.  She leaves a positive comment on “Kholodets” item of the restaurant.
 
 ## SCENARIO 3 
- * **Person** : Burak Yılmaz (guest)
- * **Task** :  Search and find a recipe for a dinner of two
- * **User Group** : People who doesn’t know how to cook.
+ * Person : Burak Yılmaz (guest)
+ * Task :  Search and find a recipe for a dinner of two
+ * User Group : People who doesn’t know how to cook.
 
 #### Personal Background:  
 Burak Yılmaz is a football player in Galatasaray. He is 29 years old, lives with his wife in İstanbul. He likes to eat low-fat but delicious food. He barely knows how to cook.
@@ -75,9 +75,9 @@ He has a wife for 2 years and this night is their anniversery of marriage. Burak
 1.  He gives up for rating and leaves the site.
 
 ## SCENARIO 4 =
- * **Person** : Kaya Akıncı (A Guest User )
- * **Task** : Check if some specific foods contain gluten or not
- * **User group** : People with allergies to some specific ingredients.
+ * Person : Kaya Akıncı (A Guest User )
+ * Task : Check if some specific foods contain gluten or not
+ * User group : People with allergies to some specific ingredients.
 
 #### Personal Background: 
 Kaya Akıncı is 38 years old and from İzmir, Turkey. Last year he found out that he has allergy to a protein group called “gluten” which is mainly contained in wheat. Therefore he always needs to be careful at what he is eating.
@@ -101,9 +101,9 @@ One day he is in bus and he is going to home. He knew that there was “Altın G
 1.  When he arrives at home, wife surprises him with gluten-free “börek”s, they taste amazing!
 
 ## SCENARIO 5
- * **Person** : Mehmet Yaşin(registered user)
- * **Task** : Writing comments about foods mobile
- * **User Group** : Gourmets who love food
+ * Person : Mehmet Yaşin(registered user)
+ * Task : Writing comments about foods mobile
+ * User Group : Gourmets who love food
 
 #### Personal Background: 
 Mehmet Yaşin is a journalist and a gourmet who has a tv show about ethnic cuisine of anatolia. He is an experienced user who writes comments about foods on Acıktım.com and gets many likes.
@@ -120,9 +120,9 @@ Mehmet visits Trabzon for his TV show episode and tastes some traditional food i
 1.  1 hour later he checks his comments and sees he got 20 upvotes for his comment from who are following his account.
 
 ## SCENARIO 6 
- * **Person** : Mutfak(Institution)
- * **Task** : Uploading daily menu
- * **User Group** : Institutions who have daily menus
+ * Person : Mutfak(Institution)
+ * Task : Uploading daily menu
+ * User Group : Institutions who have daily menus
 
 #### Personal Background: 
 Mutfak is a small restaurant around Boğaziçi University. It provides homemade foods to its customers and has daily menus.
