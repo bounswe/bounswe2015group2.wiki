@@ -14,7 +14,7 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 * [Domain Analysis]()
 * [Requirements]()
 * [User Scenarios]()
-* [Use Cases]
+* [Use Cases]()
 * [Test Cases]()
 # Mockups
 * [Web Mockups]()
