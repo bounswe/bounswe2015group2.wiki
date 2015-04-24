@@ -4,8 +4,10 @@ This page includes scenarios of "Acıktım" project.
  * **Person** : Mustafa Yılmaz (A guest)
  * **Task** : Search and prepare a pre-workout energizer smoothie. 
  * **User group** : Sportive people who are very cautious on their diet.
+
  Personal Background: 
  Mustafa Yılmaz is from İstanbul, Turkey and 21 years old. He is an exchange student at Oxford University, studying Sociology. He works-out in school gym regularly and he pursues a healthy diet concentrated on fibre, fruit, low-fat based meals. He has no idea about Acıktım.
+
  Pre-Scenario: 
  Mustafa will go to gym in 1 hour, so he wants a fruit based natural drink which be done pretty quickly to freshen himself up just before workout. He googles “fruit smoothie recipes” and finds Acıktım.com. On home page without registrating, He searches for “banana smoothie” and adds “. On the restrictions he chooses “preparetion time: short, fat: low, type: drink”. 
 Actions: 
