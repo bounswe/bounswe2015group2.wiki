@@ -70,6 +70,6 @@ Scientific American Solve science, tech, and policy problems.
 ---------------------------------------------------------------
 
 *References:*
-  * [http://www.forbes.com/sites/centurylink/2014/04/17/why-creative-crowdsourcing-is-good-for-business/]
-  * [http://en.wikipedia.org/wiki/Crowdsourcing]
-  * [https://www.wethinq.com/en/blog/2014/08/12/39-Great-Crowdsourcing-Examples.html]
+  * http://www.forbes.com/sites/centurylink/2014/04/17/why-creative-crowdsourcing-is-good-for-business/
+  * http://en.wikipedia.org/wiki/Crowdsourcing
+  * https://www.wethinq.com/en/blog/2014/08/12/39-Great-Crowdsourcing-Examples.html
