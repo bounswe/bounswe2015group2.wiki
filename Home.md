@@ -23,7 +23,7 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 
 # Diagrams
 * [Sequence Diagrams]()
-* [Class Diagram]()
+* [Class Diagram](https://github.com/bounswe2015group2/bounswe2015group2/wiki/ClassDiagram)
 
 # Meeting Notes
 * [Meeting 10 - Week 6 (27.03.2015)](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Meeting10)
