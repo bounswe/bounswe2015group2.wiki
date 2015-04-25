@@ -44,28 +44,28 @@ Online businesses can use crowdsourced information about search results to make 
 
 **Wikipedia** is often cited as a successful example of crowdsourcing,[159] despite objections by co-founder Jimmy Wales to the term.
 
-*Picnic Green Challenge*- Ideas to save the planet.
+**Picnic Green Challenge**- Ideas to save the planet.
 
-*Innovation Exchange* - Open innovation challenges from all over the world. 
+**Innovation Exchange** - Open innovation challenges from all over the world. 
 
 Fortune 500 companies or non-profits you will find it here.
 
-*Open Ideo* - Solve big challenges for social good.
+**Open Ideo** - Solve big challenges for social good.
 
-*Eyeka *- Limited number of competitions right now but we are hoping to see this one grow!
+**Eyeka**- Limited number of competitions right now but we are hoping to see this one grow!
 
-*My Starbucks Idea*- Submit ideas for Starbucks products or community initiatives.
+**My Starbucks Idea**- Submit ideas for Starbucks products or community initiatives.
 
-*GE Ecomagination*- Submit ideas for environmentally friendly products.
+**GE Ecomagination**- Submit ideas for environmentally friendly products.
 Scientific American Solve science, tech, and policy problems.
 
-*Innocentive*- Post and solve prize challenges or browse their resources.
+**Innocentive**- Post and solve prize challenges or browse their resources.
 
-*Idea Connection*- Solve problems for monetary prizes.
+**Idea Connection**- Solve problems for monetary prizes.
 
-*Crowd Spring* - crowdsource graphic design and logos.
+**Crowd Spring** - crowdsource graphic design and logos.
 
-99Designs- crowdsource graphic design.
+**99Designs** - crowdsource graphic design.
 
 ---------------------------------------------------------------
 
