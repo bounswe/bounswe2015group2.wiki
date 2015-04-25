@@ -3,7 +3,7 @@ Jeff Howe and Mark Robinson, editors at Wired Magazine, coined the term "crowdso
 "Simply defined, crowdsourcing represents the act of a company or institution taking a function once performed by employees and outsourcing it to an undefined (and generally large) network of people in the form of an open call. This can take the form of peer-production (when the job is performed collaboratively), but is also often undertaken by sole individuals. The crucial prerequisite is the use of the open call format and the large network of potential laborers."
 
 
-=DIFFERENT TYPES OF CROWDSOURCING=
+= DIFFERENT TYPES OF CROWDSOURCING =
 
 *Crowdsource Design*:If you’re looking for a logo design, you can tell a crowd of designers what you want, how much you will pay, and your deadline. All interested designers will create a finished design specifically for you. You’ll receive 50-300+ different finished logo designs, and you can keep whichever design you like the best. By doing design this way, crowdsourcing actually increases the quality & decreases the price, compared to online freelancing.
 
@@ -35,7 +35,7 @@ Brick-and-mortar retailers could use the crowd for secret shopping to gain insig
 
 Online businesses can use crowdsourced information about search results to make them more relevant to users, and thus, increase engagement or conversion.
 
-=THE MOST KNOWN EXAMPLES OF CROWDSOURCING APPLICATIONS=
+= THE MOST KNOWN EXAMPLES OF CROWDSOURCING APPLICATIONS =
 
 *Wikipedia* is often cited as a successful example of crowdsourcing,[159] despite objections by co-founder Jimmy Wales to the term.
 
