@@ -6,10 +6,11 @@ Hello, this is Serhat. I graduated from EE Boun in 2014. I am an electronic desi
 
 My current projects are:
 
-Power Line Communication (PLC) Modem - Software Design
-Electronic Smart Shelf Label - System and Software Design
-Laparoscopic Imaging System - System and Software Design
-Some defense industry projects - Software Design
+ * Power Line Communication (PLC) Modem - Software Design
+ * Electronic Smart Shelf Label - System and Software Design
+ * Laparoscopic Imaging System - System and Software Design
+ * Some defense industry projects - Software Design
+
 My e-mail address is: serhatilbey@yandex.com
 
 I would like to meet enthusiastic people at engineering and cooperate with them.
