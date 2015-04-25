@@ -19,7 +19,7 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 
 # Mockups
 * [Web Mockups](https://github.com/bounswe2015group2/bounswe2015group2/wiki/WebMockups)
-* [Mobile Mockups]()
+* [Mobile Mockups](https://github.com/bounswe2015group2/bounswe2015group2/wiki/MobileMockups)
 
 # Diagrams
 * [Sequence Diagrams]()
