@@ -43,7 +43,7 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 * [Semantic Tagging and Searching]()
 
 # Team Members
-* [Behlülcan Mert Çotuk]()
+* [Behlülcan Mert Çotuk](https://github.com/bounswe2015group2/bounswe2015group2/wiki/MertCotuk)
 * [Mehmet Eren Söğüt]()
 * [Murat Cenk Batman]()
 * [Murat Sinan Açlan]()
