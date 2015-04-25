@@ -6,7 +6,7 @@ Below there exist different mobile mockups for Acıktım
 ![http://i.hizliresim.com/39dG9A.png](http://i.hizliresim.com/39dG9A.png)
 
 ### 2.Create Account ###
-![https://scontent-lhr.xx.fbcdn.net/hphotos-xaf1/v/t1.0-9/11083632_10153154646397970_3503052103316280623_n.jpg?oh=3797fc8379d1a74515b6ac61030826d1&oe=5583908E]
+![](https://scontent-lhr.xx.fbcdn.net/hphotos-xaf1/v/t1.0-9/11083632_10153154646397970_3503052103316280623_n.jpg?oh=3797fc8379d1a74515b6ac61030826d1&oe=5583908E)
 
 ### 3.Homepage ###
 ![http://i.imgur.com/B1ctP38.png](http://i.imgur.com/B1ctP38.png)
