@@ -9,8 +9,8 @@ The guiding page of our project.
    * [Use Cases]() 
    * [Test Cases]()
  * Mockups
-   * [Web Mockups]()
-   * [Mobile Mockups]()
+   * [Web Mockups](https://github.com/bounswe2015group2/bounswe2015group2/wiki/WebMockups)
+   * [Mobile Mockups](https://github.com/bounswe2015group2/bounswe2015group2/wiki/MobileMockups)
  * Diagrams
    * [Sequence Diagrams]()
    * [Class Diagram]()
@@ -41,4 +41,4 @@ The guiding page of our project.
    * [Serhat İlbey]()
    * [Sıla Güler](https://github.com/bounswe2015group2/bounswe2015group2/wiki/SilaGuler)
    * [Uğur Tombul]()
-   * [Öykü Yılmaz]()
+   * [Öykü Yılmaz](https://github.com/bounswe2015group2/bounswe2015group2/wiki/OykuYilmaz)
