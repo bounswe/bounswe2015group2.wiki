@@ -5,7 +5,8 @@ Jeff Howe and Mark Robinson, editors at Wired Magazine, coined the term "crowdso
 
 # DIFFERENT TYPES OF CROWDSOURCING
 
-## Crowdsource Design:If you’re looking for a logo design, you can tell a crowd of designers what you want, how much you will pay, and your deadline. All interested designers will create a finished design specifically for you. You’ll receive 50-300+ different finished logo designs, and you can keep whichever design you like the best. By doing design this way, crowdsourcing actually increases the quality & decreases the price, compared to online freelancing.
+## Crowdsource Design:
+If you’re looking for a logo design, you can tell a crowd of designers what you want, how much you will pay, and your deadline. All interested designers will create a finished design specifically for you. You’ll receive 50-300+ different finished logo designs, and you can keep whichever design you like the best. By doing design this way, crowdsourcing actually increases the quality & decreases the price, compared to online freelancing.
 
 *Crowdfunding*:Crowdfunding involves asking a crowd of people to donate money to your project. For example, if you want to raise $10,000 to pay for studio time to record a new CD, crowdfunding can help you raise that money.. You find a crowdfunding platform, set the goal amount, deadline, and any rewards offered to donors. You must raise 100% of your goal before the deadline, or all the donations are returned to the donors. Deadlines are typically less than 60 days.
 
