@@ -38,7 +38,7 @@ The guiding page of our project.
    * [Mustafa Taha Koçyiğit]()
    * [Onur Neşvat]()
    * [Ozan Mahir Yıldırım]()
-   * [Serhat İlbey]()
+   * [Serhat İlbey](https://github.com/bounswe2015group2/bounswe2015group2/wiki/SerhatIlbey)
    * [Sıla Güler](https://github.com/bounswe2015group2/bounswe2015group2/wiki/SilaGuler)
    * [Uğur Tombul]()
    * [Öykü Yılmaz](https://github.com/bounswe2015group2/bounswe2015group2/wiki/OykuYilmaz)
