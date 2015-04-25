@@ -54,4 +54,4 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 * [Serhat İlbey]()
 * [Sıla Güler](https://github.com/bounswe2015group2/bounswe2015group2/wiki/SilaGuler)
 * [Uğur Tombul]()
-* [Öykü Yılmaz]()
+* [Öykü Yılmaz](https://github.com/bounswe2015group2/bounswe2015group2/wiki/OykuYilmaz)
