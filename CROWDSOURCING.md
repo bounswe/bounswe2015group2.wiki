@@ -42,7 +42,7 @@ Online businesses can use crowdsourced information about search results to make 
 
 # THE MOST KNOWN EXAMPLES OF CROWDSOURCING APPLICATIONS
 
-## Wikipedia ## is often cited as a successful example of crowdsourcing,[159] despite objections by co-founder Jimmy Wales to the term.
+**Wikipedia** is often cited as a successful example of crowdsourcing,[159] despite objections by co-founder Jimmy Wales to the term.
 
 *Picnic Green Challenge*- Ideas to save the planet.
 
