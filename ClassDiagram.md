@@ -1,3 +1,5 @@
 ## Class Diagram ##
 
-![](http://i.imgur.com/wLEP6nL.png)
+The corrected version of the class diagram is provided below.
+
+![](http://i.imgur.com/kMqQHmy.png)
