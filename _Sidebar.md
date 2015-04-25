@@ -30,7 +30,7 @@ The guiding page of our project.
    * [Meeting 2 - Week 3 (02.03.2015)](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Meeting2)
    * [Meeting 1 - Week 1 (16.02.2015)](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Meeting1)
  * Team Members
-   * [Behlülcan Mert Çotuk]()
+   * [Behlülcan Mert Çotuk](https://github.com/bounswe2015group2/bounswe2015group2/wiki/MertCotuk)
    * [Mehmet Eren Söğüt]()
    * [Murat Cenk Batman]()
    * [Murat Sinan Açlan]()
