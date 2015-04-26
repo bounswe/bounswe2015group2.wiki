@@ -53,7 +53,7 @@ Semantic search works on the principles of language semantics. Unlike typical se
 
 
 
-[Overview to semantic search methodologies](https://code.google.com/p/bounswe2015group2/wiki/OverviewToSemanticSearchMethodologies?ts=1424603726&updated=OverviewToSemanticSearchMethodologies)
+[Overview to semantic search methodologies](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Overview-To-Semantic-Search-Methodologies)
 
 # References #
   * http://en.wikipedia.org/wiki/Semantic_Web#Purpose]
