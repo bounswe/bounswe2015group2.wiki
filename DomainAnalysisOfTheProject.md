@@ -27,7 +27,7 @@ In this project, we are going to develop web and Android applications. And, we a
 
 ![](https://lh6.ggpht.com/N5hg8QsOWPNoKao1ccc9aBCOHVinwY03hRldne6AfVUBQZCBmHZDxYm6sHd9g-BS8n4=w300?dummy=.png)
 
-====*Description*====
+##Description##
 My Fitness Pal is a free calorie counter application. It provides its users with over 5 million foods in their database. 
 
 ====*Key Features*====
