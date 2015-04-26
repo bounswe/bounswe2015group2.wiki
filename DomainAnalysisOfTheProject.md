@@ -23,14 +23,14 @@ In this project, we are going to develop web and Android applications. And, we a
 
 **Competing Software**
 
-***1. My Fitness Pal***
+##1. My Fitness Pal##
 
 ![](https://lh6.ggpht.com/N5hg8QsOWPNoKao1ccc9aBCOHVinwY03hRldne6AfVUBQZCBmHZDxYm6sHd9g-BS8n4=w300?dummy=.png)
 
-##Description##
+###Description###
 My Fitness Pal is a free calorie counter application. It provides its users with over 5 million foods in their database. 
 
-====*Key Features*====
+###Key Features###
   * Keeping track of the calorie users take from foods
   * Keeping track of the calorie users burn during an exercise
   * Accessing database via search food name functionality
@@ -39,11 +39,11 @@ My Fitness Pal is a free calorie counter application. It provides its users with
   * Sharing activities with friends 
   * Integration with iPhone step calculator
   * Integration with Facebook
-====*Users*====
+###Users###
 Food consumers are the only users of this application.
-====*Environment*====
+###Environment###
 It provides both web and mobile apps, and these apps are synchronized automatically so that users diaries are always up-to-date.
-====*Differences*====
+###Differences###
 Main difference between My Fitness Pal and our app is that My Fitness Pal is only for the use of food consumers not for the use of food providers. My Fitness Pal app concentrates on helping food consumers to track their food intake, but it does not recommend a food, a recipe or a restaurant based on its users' food history or health condition. Food consumers can share some recipes but they are required to enter calorie, the amount of protein, fat and carbohydrate for the recipe. Nutritional value of the recipes is not computed based on the ingredients, it's entered by users which decreases data reliability.
 There doesn't exist a food provider profile, they can not share daily menus or recipes, there is no rating system.
 
