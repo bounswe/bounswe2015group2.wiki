@@ -47,7 +47,7 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 * [Mehmet Eren Söğüt]()
 * [Murat Cenk Batman]()
 * [Murat Sinan Açlan]()
-* [Mustafa Onur Eken]()
+* [Mustafa Onur Eken](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Mustafa-Onur-Eken)
 * [Mustafa Taha Koçyiğit]()
 * [Onur Neşvat]()
 * [Ozan Mahir Yıldırım]()
