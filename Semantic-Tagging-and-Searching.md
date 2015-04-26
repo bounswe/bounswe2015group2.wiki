@@ -2,7 +2,9 @@
 
 Let's say we are managing a very big chunk of data (e.g. a mailbox of a person with lots of e-mails in it). When the time comes, we will need to extract some data from that pool because we will need that particular information. Traditionally, to do that we simply conduct a full search through the data pool which is time consuming or ,worse, may end up with false failure (We do not find the information even though it exists in the pool, due to human-errors). Semantic tagging allows us to attach "meaningful description words" for each datum so that we can classify data and we can increase findability and search speed. Therefore we need semantic tagging in order to decrease chance of error and time spent on the search. We call this type of tagging "semantic" because tags are to be read by human-beings which necessitates the "text" of tags to be meaningful in human-spoken languages. As a result of this concept tags are created, edited, deleted, etc by the particular person who would like to manage the big data.
 
+![Image of Some Tags]
 (http://i.imgur.com/8TPjxnK.png)
+
 _Some example tags from a mailbox_
 # Semantic HTML Elements #
 
