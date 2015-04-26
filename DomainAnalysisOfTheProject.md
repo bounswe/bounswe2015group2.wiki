@@ -1,10 +1,10 @@
-***summary***
+###summary###
 This page is reporting the findings on General knowledge about the domain, Customers and users, The environment, Competing software and Similarities to other domains
 
-**General knowledge about the domain**
+##General knowledge about the domain##
 Our project is focusing on the domains of food, wellness and sharing the common tastes. In today's world, we are provided with a wide range of foods not only by food provider companies, but also by lots of restaurants, cafes etc. But, we have little information about which food product or recipe is more appropriate for our taste and health unless we try. Besides, we don't know the nutritional information of the foods we consumed in a restaurant or our home. In order to provide these information to food consumers in these domains, some crowd sourcing applications come up with a system linking the food providers and consumers of food based on healthy data.
 
-**Customers and Users**
+##Customers and Users##
 Users of this application are: 
   * Food consumers who are caring about:
    * which nutrients exist in what they eat, getting guidance about food/nutrition intake
@@ -17,11 +17,11 @@ Users of this application are:
    * sharing delicious recipes or daily menus inviting food consumers to try their food and letting them to know the nutritional elements of what they eat 
    * getting feedback from consumers in order to provide them with more delicious or healthier food 
 
-**Environment**
+##Environment##
 
 In this project, we are going to develop web and Android applications. And, we are going to provide API for both of these platforms. 
 
-**Competing Software**
+#Competing Software#
 
 ##1. My Fitness Pal##
 
@@ -76,28 +76,33 @@ Main difference between Foursquare and our project is that Foursquare is used no
 
 ##3. Healthy Food##
 ![](http://www.healthyfood.co.nz/sites/all/themes/hf/logo-home.jpg)
-====*Description*====
+###Description###
 Healthy food is a food guide website. It guides its users with healthy food recipes, instructions to cook that recipe and nutrition information of that meal. 
-====*Key Features*====
+
+###Key Features###
   * Providing recipes, instructions to cook that recipe, nutrition and health information about that recipe 
   * Categorizing the recipes so that recommending similar recipes to its users while they are searching for a certain type of recipe (e.g. Chinese food)
   * Providing a recipe feedback system for its registered users
   * Publishing most viewed and top rated recipes (based on rating system)
   * Integration with health related news and blogs
   * Starting competitions in order to motivate people to cook 
-====*Users*====
+
+###Users###
 Cooks, and food consumers who are caring for eating healthy
-====* Environment*====
+
+### Environment###
 This provides a web app. 
-====* Differences*====
+
+###Differences###
 Main difference between our project and healthy food is that Healthy food is more like a portal in which its users find useful information about eating healthy. It does not only focus on recipes, but also, it focuses on blogs, news and magazines about food and health.  It’s a web site for cooks to find recipes, see its nutritional info, learn how to cook, and give feedback for them after they try. In the sense that users can get nutritional and health info about a recipe, this web site is similar to our application. But, in our application, there will be food providers as well as food consumers. Although they are not going to explicitly declare their recipe, they are going to provide only nutritional facts and health information about their recipe. Healthy food does not have a mobile app. 
 
-***4. Yemeksepeti***
+##4. Yemeksepeti##
 ![](http://www.webeyn.com/wp-content/uploads/Yemeksepeti-logo-webeyn.jpg)
 
-====*Description*====
+###Description###
 Yemeksepeti is online food delivery portal which receives your orders and transmit to the restaurants  with all details.
-====*Key Features*====
+
+###Key Features###
   * It also has  2 types entrance as a user and restaurant.
   * You can see menu of Restaurants,choose one  and sometimes add extra ingredients
   * After user gives a order,he can make evaluation about it.There is 3 categories as service,speed and taste and you give points over 10 each of these categories
@@ -105,33 +110,40 @@ Yemeksepeti is online food delivery portal which receives your orders and transm
   * Restaurants also have right to give extra information about their food 
   * When enter some Restaurant page you can see user comments about it
   * Users can search location based.
-====*Users*====
+
+###Users###
 Generally this application is used to choose nearby foods and order them
-====*Environment*====
+
+###Environment###
 It provides both web and mobile apps.But especially web apps is in the foreground
-====*Differences*====
+
+###Differences###
  When enter some Restaurant page you can see user comments about it but from there you cannot reach any comments that is written by this user for any other Restaurant. Also in the yemeksepeti.com have no user profile which you can follow or be followed.In addition in this web site only institutional type user could share menus ,there is no right to  this  for personal user.There is also no searching system or tags for nutritional data in the yemeksepeti. When you search a burger in this site ,it will list all burgers in the system whether they have same amount beef or not.Contain cheese with lactose or bread with gluten is not a matter for yemeksepeti. But our application will be capable to distinguish them.
 
-***5. Twitter***
+##5. Twitter##
 ![](http://apptecnologia.eu/wp-content/uploads/2015/01/twitter-noticias.png)
 
-====*Description*====
+###Description###
 Twitter is a social-network website where people can have an account, share something and see what the other people share.
-====*Key Features*====
+
+###Key Features###
  * There is only one type of user
  * There is a restriction which prevents user to tweet something more than 140 characters   
  * Users can follow each other
  * There is a chatting system on Twitter
  * There is a favourite and retweet feature to keep in mind something liked and  show them to the people
-====*Users*====
+
+###Users###
 This application is used by everyone without any purposive restriction
-====*Environment*====
+
+###Environment###
 It provides both web and mobile apps, and these apps are synchronized 
-====*Differences*====
+
+###Differences###
 There are some differences between Twitter and our product. For example, since users can share their menu or recipes in the system, there will not be a character restriction and this is a real advantage. Also, we will use some filtering system to recommend something to the user and not only with filters but also with past preferences, location etc. Chatting system is not a feature of our project. The biggest advantage is that Twitter is a global social network consists of all the topics, but our project will help people just in terms of what to eat. So it is more purposive. As another benefit, the providers have to explain the ingredients of their products. So user can easily learn he/she is. Conversely the liking or retweeting feature, our system will include a detailed ranking system. So people will give points not only to the taste, but also location, cleanliness, speed of service etc.
 
 
-**Similarities to other domains**
+##Similarities to other domains##
 This application is going to be the easiest and the most interactive way for users to share their food experience. It does not only focus on calorie calculation for a food like most of its competitors do, it also focus on providing accurate information about nutritional data. Although this application differs from its competitors in various aspects as we stated above, it shares some similarities not only with them and but also with some other applications in the other domains like travel guidance.
 For example,
 
@@ -141,7 +153,7 @@ Booking.com provides its users with the following functionalities: Advanced sear
 
 These are some of the similar functionalities that we are going to provide in our application.
 
-***References***
+##References##
   * [https://www.myfitnesspal.com/]
   * [https://foursquare.com/about/]
   * [https://webeyn.com]
