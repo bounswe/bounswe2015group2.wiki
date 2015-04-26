@@ -1,4 +1,5 @@
-**summary** This page is reporting the findings on General knowledge about the domain, Customers and users, The environment, Competing software and Similarities to other domains
+**summary** 
+This page is reporting the findings on General knowledge about the domain, Customers and users, The environment, Competing software and Similarities to other domains
 
 **General knowledge about the domain**
 Our project is focusing on the domains of food, wellness and sharing the common tastes. In today's world, we are provided with a wide range of foods not only by food provider companies, but also by lots of restaurants, cafes etc. But, we have little information about which food product or recipe is more appropriate for our taste and health unless we try. Besides, we don't know the nutritional information of the foods we consumed in a restaurant or our home. In order to provide these information to food consumers in these domains, some crowd sourcing applications come up with a system linking the food providers and consumers of food based on healthy data.
