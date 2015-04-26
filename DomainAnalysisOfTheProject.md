@@ -1,6 +1,6 @@
-#summary This page is reporting the findings on General knowledge about the domain, Customers and users, The environment, Competing software and Similarities to other domains
+**summary This page is reporting the findings on General knowledge about the domain, Customers and users, The environment, Competing software and Similarities to other domains
 
-==General knowledge about the domain==
+**General knowledge about the domain**
 Our project is focusing on the domains of food, wellness and sharing the common tastes. In today's world, we are provided with a wide range of foods not only by food provider companies, but also by lots of restaurants, cafes etc. But, we have little information about which food product or recipe is more appropriate for our taste and health unless we try. Besides, we don't know the nutritional information of the foods we consumed in a restaurant or our home. In order to provide these information to food consumers in these domains, some crowd sourcing applications come up with a system linking the food providers and consumers of food based on healthy data.
 
 ==Customers and Users==
@@ -24,7 +24,7 @@ In this project, we are going to develop web and Android applications. And, we a
 
 ===1. My Fitness Pal===
 
-[https://lh6.ggpht.com/N5hg8QsOWPNoKao1ccc9aBCOHVinwY03hRldne6AfVUBQZCBmHZDxYm6sHd9g-BS8n4=w300?dummy=.png]
+![](https://lh6.ggpht.com/N5hg8QsOWPNoKao1ccc9aBCOHVinwY03hRldne6AfVUBQZCBmHZDxYm6sHd9g-BS8n4=w300?dummy=.png)
 
 ====*Description*====
 My Fitness Pal is a free calorie counter application. It provides its users with over 5 million foods in their database. 
@@ -47,7 +47,7 @@ Main difference between My Fitness Pal and our app is that My Fitness Pal is onl
 There doesn't exist a food provider profile, they can not share daily menus or recipes, there is no rating system.
 
 ===2. Foursquare===
-[https://playfoursquare.s3.amazonaws.com/press/2014/foursquare-logomark.png]
+![](https://playfoursquare.s3.amazonaws.com/press/2014/foursquare-logomark.png)
 ====*Description*====
 Foursquare is an application who is guiding its users to most appealing experience for them. 
 ====*Key Features*====
@@ -66,7 +66,7 @@ It provides both web and mobile apps.
 Main difference between Foursquare and our project is that Foursquare is used not only by the people who are looking for food, people are using to find some bars, hair designers, sport clubs etc. And, it is assertive about recommending places to its users based on their preferences via tagging system. It is not one of the food tracking applications. It does not give any calorie or nutrient information about the food. 
 
 ===3. Healthy Food===
-[http://www.healthyfood.co.nz/sites/all/themes/hf/logo-home.jpg]
+![](http://www.healthyfood.co.nz/sites/all/themes/hf/logo-home.jpg)
 ====*Description*====
 Healthy food is a food guide website. It guides its users with healthy food recipes, instructions to cook that recipe and nutrition information of that meal. 
 ====*Key Features*====
@@ -84,7 +84,7 @@ This provides a web app.
 Main difference between our project and healthy food is that Healthy food is more like a portal in which its users find useful information about eating healthy. It does not only focus on recipes, but also, it focuses on blogs, news and magazines about food and health.  It’s a web site for cooks to find recipes, see its nutritional info, learn how to cook, and give feedback for them after they try. In the sense that users can get nutritional and health info about a recipe, this web site is similar to our application. But, in our application, there will be food providers as well as food consumers. Although they are not going to explicitly declare their recipe, they are going to provide only nutritional facts and health information about their recipe. Healthy food does not have a mobile app. 
 
 ===4. Yemeksepeti===
-[http://www.webeyn.com/wp-content/uploads/Yemeksepeti-logo-webeyn.jpg]
+![](http://www.webeyn.com/wp-content/uploads/Yemeksepeti-logo-webeyn.jpg)
 
 ====*Description*====
 Yemeksepeti is online food delivery portal which receives your orders and transmit to the restaurants  with all details.
@@ -104,7 +104,7 @@ It provides both web and mobile apps.But especially web apps is in the foregroun
  When enter some Restaurant page you can see user comments about it but from there you cannot reach any comments that is written by this user for any other Restaurant. Also in the yemeksepeti.com have no user profile which you can follow or be followed.In addition in this web site only institutional type user could share menus ,there is no right to  this  for personal user.There is also no searching system or tags for nutritional data in the yemeksepeti. When you search a burger in this site ,it will list all burgers in the system whether they have same amount beef or not.Contain cheese with lactose or bread with gluten is not a matter for yemeksepeti. But our application will be capable to distinguish them.
 
 ===5. Twitter===
-[http://apptecnologia.eu/wp-content/uploads/2015/01/twitter-noticias.png]
+![](http://apptecnologia.eu/wp-content/uploads/2015/01/twitter-noticias.png)
 
 ====*Description*====
 Twitter is a social-network website where people can have an account, share something and see what the other people share.
