@@ -46,7 +46,7 @@ It provides both web and mobile apps, and these apps are synchronized automatica
 Main difference between My Fitness Pal and our app is that My Fitness Pal is only for the use of food consumers not for the use of food providers. My Fitness Pal app concentrates on helping food consumers to track their food intake, but it does not recommend a food, a recipe or a restaurant based on its users' food history or health condition. Food consumers can share some recipes but they are required to enter calorie, the amount of protein, fat and carbohydrate for the recipe. Nutritional value of the recipes is not computed based on the ingredients, it's entered by users which decreases data reliability.
 There doesn't exist a food provider profile, they can not share daily menus or recipes, there is no rating system.
 
-===2. Foursquare===
+***2. Foursquare***
 ![](https://playfoursquare.s3.amazonaws.com/press/2014/foursquare-logomark.png)
 ====*Description*====
 Foursquare is an application who is guiding its users to most appealing experience for them. 
@@ -65,7 +65,7 @@ It provides both web and mobile apps.
 ====*Differences*====
 Main difference between Foursquare and our project is that Foursquare is used not only by the people who are looking for food, people are using to find some bars, hair designers, sport clubs etc. And, it is assertive about recommending places to its users based on their preferences via tagging system. It is not one of the food tracking applications. It does not give any calorie or nutrient information about the food. 
 
-===3. Healthy Food===
+***3. Healthy Food***
 ![](http://www.healthyfood.co.nz/sites/all/themes/hf/logo-home.jpg)
 ====*Description*====
 Healthy food is a food guide website. It guides its users with healthy food recipes, instructions to cook that recipe and nutrition information of that meal. 
@@ -83,7 +83,7 @@ This provides a web app.
 ====* Differences*====
 Main difference between our project and healthy food is that Healthy food is more like a portal in which its users find useful information about eating healthy. It does not only focus on recipes, but also, it focuses on blogs, news and magazines about food and health.  It’s a web site for cooks to find recipes, see its nutritional info, learn how to cook, and give feedback for them after they try. In the sense that users can get nutritional and health info about a recipe, this web site is similar to our application. But, in our application, there will be food providers as well as food consumers. Although they are not going to explicitly declare their recipe, they are going to provide only nutritional facts and health information about their recipe. Healthy food does not have a mobile app. 
 
-===4. Yemeksepeti===
+***4. Yemeksepeti***
 ![](http://www.webeyn.com/wp-content/uploads/Yemeksepeti-logo-webeyn.jpg)
 
 ====*Description*====
@@ -103,7 +103,7 @@ It provides both web and mobile apps.But especially web apps is in the foregroun
 ====*Differences*====
  When enter some Restaurant page you can see user comments about it but from there you cannot reach any comments that is written by this user for any other Restaurant. Also in the yemeksepeti.com have no user profile which you can follow or be followed.In addition in this web site only institutional type user could share menus ,there is no right to  this  for personal user.There is also no searching system or tags for nutritional data in the yemeksepeti. When you search a burger in this site ,it will list all burgers in the system whether they have same amount beef or not.Contain cheese with lactose or bread with gluten is not a matter for yemeksepeti. But our application will be capable to distinguish them.
 
-===5. Twitter===
+***5. Twitter***
 ![](http://apptecnologia.eu/wp-content/uploads/2015/01/twitter-noticias.png)
 
 ====*Description*====
@@ -122,7 +122,7 @@ It provides both web and mobile apps, and these apps are synchronized
 There are some differences between Twitter and our product. For example, since users can share their menu or recipes in the system, there will not be a character restriction and this is a real advantage. Also, we will use some filtering system to recommend something to the user and not only with filters but also with past preferences, location etc. Chatting system is not a feature of our project. The biggest advantage is that Twitter is a global social network consists of all the topics, but our project will help people just in terms of what to eat. So it is more purposive. As another benefit, the providers have to explain the ingredients of their products. So user can easily learn he/she is. Conversely the liking or retweeting feature, our system will include a detailed ranking system. So people will give points not only to the taste, but also location, cleanliness, speed of service etc.
 
 
-==Similarities to other domains==
+**Similarities to other domains**
 This application is going to be the easiest and the most interactive way for users to share their food experience. It does not only focus on calorie calculation for a food like most of its competitors do, it also focus on providing accurate information about nutritional data. Although this application differs from its competitors in various aspects as we stated above, it shares some similarities not only with them and but also with some other applications in the other domains like travel guidance.
 For example,
 
@@ -132,7 +132,7 @@ Booking.com provides its users with the following functionalities: Advanced sear
 
 These are some of the similar functionalities that we are going to provide in our application.
 
-===References===
+***References***
   * [https://www.myfitnesspal.com/]
   * [https://foursquare.com/about/]
   * [https://webeyn.com]
