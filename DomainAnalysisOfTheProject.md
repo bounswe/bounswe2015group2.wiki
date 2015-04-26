@@ -1,9 +1,9 @@
-**summary This page is reporting the findings on General knowledge about the domain, Customers and users, The environment, Competing software and Similarities to other domains
+**summary** This page is reporting the findings on General knowledge about the domain, Customers and users, The environment, Competing software and Similarities to other domains
 
 **General knowledge about the domain**
 Our project is focusing on the domains of food, wellness and sharing the common tastes. In today's world, we are provided with a wide range of foods not only by food provider companies, but also by lots of restaurants, cafes etc. But, we have little information about which food product or recipe is more appropriate for our taste and health unless we try. Besides, we don't know the nutritional information of the foods we consumed in a restaurant or our home. In order to provide these information to food consumers in these domains, some crowd sourcing applications come up with a system linking the food providers and consumers of food based on healthy data.
 
-==Customers and Users==
+**Customers and Users**
 Users of this application are: 
   * Food consumers who are caring about:
    * which nutrients exist in what they eat, getting guidance about food/nutrition intake
@@ -16,13 +16,13 @@ Users of this application are:
    * sharing delicious recipes or daily menus inviting food consumers to try their food and letting them to know the nutritional elements of what they eat 
    * getting feedback from consumers in order to provide them with more delicious or healthier food 
 
-==Environment==
+**Environment**
 
 In this project, we are going to develop web and Android applications. And, we are going to provide API for both of these platforms. 
 
-==Competing Software==
+**Competing Software**
 
-===1. My Fitness Pal===
+***1. My Fitness Pal***
 
 ![](https://lh6.ggpht.com/N5hg8QsOWPNoKao1ccc9aBCOHVinwY03hRldne6AfVUBQZCBmHZDxYm6sHd9g-BS8n4=w300?dummy=.png)
 
