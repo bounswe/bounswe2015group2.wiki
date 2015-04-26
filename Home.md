@@ -15,7 +15,7 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 * [Requirements](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Requirements)
 * [User Scenarios](https://github.com/bounswe2015group2/bounswe2015group2/wiki/User-Scenarios)
 * [Use Cases]()
-* [Test Cases]()
+* [Test Cases](https://github.com/bounswe2015group2/bounswe2015group2/wiki/TestCases)
 
 # Mockups
 * [Web Mockups](https://github.com/bounswe2015group2/bounswe2015group2/wiki/WebMockups)
