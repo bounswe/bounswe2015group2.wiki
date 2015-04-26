@@ -39,10 +39,13 @@ My Fitness Pal is a free calorie counter application. It provides its users with
   * Sharing activities with friends 
   * Integration with iPhone step calculator
   * Integration with Facebook
+
 ###Users###
 Food consumers are the only users of this application.
+
 ###Environment###
 It provides both web and mobile apps, and these apps are synchronized automatically so that users diaries are always up-to-date.
+
 ###Differences###
 Main difference between My Fitness Pal and our app is that My Fitness Pal is only for the use of food consumers not for the use of food providers. My Fitness Pal app concentrates on helping food consumers to track their food intake, but it does not recommend a food, a recipe or a restaurant based on its users' food history or health condition. Food consumers can share some recipes but they are required to enter calorie, the amount of protein, fat and carbohydrate for the recipe. Nutritional value of the recipes is not computed based on the ingredients, it's entered by users which decreases data reliability.
 There doesn't exist a food provider profile, they can not share daily menus or recipes, there is no rating system.
