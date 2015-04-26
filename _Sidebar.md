@@ -1,7 +1,7 @@
 The guiding page of our project.
  * [Home](https://github.com/bounswe2015group2/bounswe2015group2/wiki)
  * Project Documents
-   * [User Stories]()
+   * [User Stories](https://github.com/bounswe2015group2/bounswe2015group2/wiki/User-Stories)
    * [Domain Analysis]()
    * [Requirements](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Requirements)
    * [Questions For Customer Meeting]()
