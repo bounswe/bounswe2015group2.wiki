@@ -50,11 +50,13 @@ It provides both web and mobile apps, and these apps are synchronized automatica
 Main difference between My Fitness Pal and our app is that My Fitness Pal is only for the use of food consumers not for the use of food providers. My Fitness Pal app concentrates on helping food consumers to track their food intake, but it does not recommend a food, a recipe or a restaurant based on its users' food history or health condition. Food consumers can share some recipes but they are required to enter calorie, the amount of protein, fat and carbohydrate for the recipe. Nutritional value of the recipes is not computed based on the ingredients, it's entered by users which decreases data reliability.
 There doesn't exist a food provider profile, they can not share daily menus or recipes, there is no rating system.
 
-***2. Foursquare***
+##2. Foursquare##
 ![](https://playfoursquare.s3.amazonaws.com/press/2014/foursquare-logomark.png)
-====*Description*====
+
+###Description###
 Foursquare is an application who is guiding its users to most appealing experience for them. 
-====*Key Features*====
+
+###Key Features###
   * Recommending places based on its users tastes and ratings they and their friends give for similar places
   * Tagging system in order to categorize the places and to ease the search of a user with the help of this advanced categorization
   * Location based search 
@@ -62,14 +64,17 @@ Foursquare is an application who is guiding its users to most appealing experien
   * Rating system for the places
   * Sharing activities with friends 
   * Creating personalized lists in order to save the places
-====*Users*====
+
+###Users###
 This application is used by people who are not only looking for food, but also for other experience 
-====*Environment*====
+
+###Environment###
 It provides both web and mobile apps.
-====*Differences*====
+
+###Differences###
 Main difference between Foursquare and our project is that Foursquare is used not only by the people who are looking for food, people are using to find some bars, hair designers, sport clubs etc. And, it is assertive about recommending places to its users based on their preferences via tagging system. It is not one of the food tracking applications. It does not give any calorie or nutrient information about the food. 
 
-***3. Healthy Food***
+##3. Healthy Food##
 ![](http://www.healthyfood.co.nz/sites/all/themes/hf/logo-home.jpg)
 ====*Description*====
 Healthy food is a food guide website. It guides its users with healthy food recipes, instructions to cook that recipe and nutrition information of that meal. 
