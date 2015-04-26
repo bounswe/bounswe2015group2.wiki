@@ -1,7 +1,7 @@
 
-  1. As a food consumer, I want to log in the application.    
-  2. As a food consumer I would like to access my daily consumed food list so that I can keep track of what I eat.  
-  3. As a food consumer I want to search for some menus so that I can find a menu that I like to eat.  
+  * As a food consumer, I want to log in the application.    
+  * As a food consumer I would like to access my daily consumed food list so that I can keep track of what I eat.  
+  * As a food consumer I want to search for some menus so that I can find a menu that I like to eat.  
   4. As a food consumer I would like to add foods that I found from a search menu to my repast information. I also would like to want to enter the consumed amount of that food so that I can rearrange how much I eat and see how much of each ingredient I consumed. 
   5. As a food consumer, I want to add a take-home-food under a repast by reading its bar code or QR code over the phone so that I can skip too many steps to add it to my list.    
   6. As a food consumer who often repeats to consume the same foods, I want to have a previously searched food list so that I would be able to add it quickly without searching it over and over again.  
