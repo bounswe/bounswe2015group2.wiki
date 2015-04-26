@@ -1,4 +1,4 @@
-=**summary**= 
+summary****
 This page is reporting the findings on General knowledge about the domain, Customers and users, The environment, Competing software and Similarities to other domains
 
 **General knowledge about the domain**
