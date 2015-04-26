@@ -29,11 +29,9 @@ Html is using xml tags to treat and/or classify the contents of the web-page. In
   * `<table>` _Defines a an HTML table consisting of the `<table>` element and one or more `<tr>`, `<th>`, and `<td>` elements._
   * `<img>` _Defines an image_
 
-
-  * 
 # The Purpose of Semantic Tagging #
-> The main purpose of the Semantic tagging is driving the evolution of the current data by enabling users to find, share, and combine information more easily. Humans are capable of using the data to carry out tasks such as finding the German translation for "eight days", reserving a library book, and searching for the lowest price for a DVD. However, machines cannot accomplish all of these tasks without human direction, because web pages are designed to be read by people, not machines. The semantic is a vision of information that can be readily interpreted by machines, so machines can perform more of the tedious work involved in finding, combining, and acting upon information. It uses metadata as well.
-> The Semantic tagging, as originally envisioned, is a system that enables machines to "understand" and respond to complex human requests based on their meaning. Such an "understanding" requires that the relevant information sources be semantically structured.
+The main purpose of the Semantic tagging is driving the evolution of the current data by enabling users to find, share, and combine information more easily. Humans are capable of using the data to carry out tasks such as finding the German translation for "eight days", reserving a library book, and searching for the lowest price for a DVD. However, machines cannot accomplish all of these tasks without human direction, because web pages are designed to be read by people, not machines. The semantic is a vision of information that can be readily interpreted by machines, so machines can perform more of the tedious work involved in finding, combining, and acting upon information. It uses metadata as well.
+The Semantic tagging, as originally envisioned, is a system that enables machines to "understand" and respond to complex human requests based on their meaning. Such an "understanding" requires that the relevant information sources be semantically structured.
 # The Gains of Semantic Tagging #
 > We can simply mention the gains of the semantic technology
     * enabling a tag standardization by adding a meaning;
