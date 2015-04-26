@@ -17,7 +17,7 @@ The guiding page of our project.
  * Research Topics
    * [Building Android Application]()
    * [Crowd Sourcing]()
-   * [Semantic Tagging and Searching]()
+   * [Semantic Tagging and Searching](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Semantic-Tagging-and-Searching)
  * Meeting Notes
    * [Meeting 10 - Week 6 (27.03.2015)](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Meeting10)
    * [Meeting 9 - Week 6 (25.03.2015)](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Meeting9)
