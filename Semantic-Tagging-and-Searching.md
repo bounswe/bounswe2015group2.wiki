@@ -42,7 +42,7 @@ We can simply mention the gains of the semantic technology
     * facilitating communication between different services;
     * enabling auto-classification and multilingual semantic tagging;
 # What is Semantic Search? #
-[What is semantic search?](https://code.google.com/p/bounswe2015group2/wiki/WhatIsSemanticSearch)
+[What is semantic search?](https://github.com/bounswe2015group2/bounswe2015group2/wiki/What-Is-Semantic-Search%3F)
 
 Semantic search seeks to improve search accuracy by understanding searcher intent and the contextual meaning of terms as they appear in the searchable dataspace, whether on the Web or within a closed system, to generate more relevant results.Semantic search systems consider various points including context of search, location, intent, variation of words, synonyms, generalized and specialized queries, concept matching and natural language queries to provide relevant search results.Major web search engines like Google and Bing incorporate some elements of semantic search.
 
