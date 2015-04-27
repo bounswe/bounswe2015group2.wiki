@@ -39,7 +39,7 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 * [Meeting 1 - Week 1 (16.02.2015)](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Meeting1)
 
 # Research Topics
-* [Building Android Application]()
+* [Building Android Application](https://github.com/bounswe2015group2/bounswe2015group2/wiki/BuildingAndroidApplication)
 * [Crowd Sourcing]()
 * [Semantic Tagging and Searching](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Semantic-Tagging-and-Searching)
 
