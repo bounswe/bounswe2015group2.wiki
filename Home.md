@@ -23,7 +23,7 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 * [Mobile Mockups](https://github.com/bounswe2015group2/bounswe2015group2/wiki/MobileMockups)
 
 # Diagrams
-* [Sequence Diagrams]()
+* [Sequence Diagrams](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Sequence-Diagrams)
 * [Class Diagram](https://github.com/bounswe2015group2/bounswe2015group2/wiki/ClassDiagram)
 
 # Meeting Notes
