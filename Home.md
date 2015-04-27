@@ -14,7 +14,7 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 * [Domain Analysis](https://github.com/bounswe2015group2/bounswe2015group2/wiki/DomainAnalysisOfTheProject)
 * [Requirements](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Requirements)
 * [User Scenarios](https://github.com/bounswe2015group2/bounswe2015group2/wiki/User-Scenarios)
-* [Use Cases]()
+* [Use Cases](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Use-Cases)
 * [Test Cases](https://github.com/bounswe2015group2/bounswe2015group2/wiki/TestCases)
 * [Project Plan](https://drive.google.com/file/d/0Bzn4MSUreJAiZ2J1eVd1Y0NOZU0/view?usp=sharing)
 
