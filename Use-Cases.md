@@ -1,7 +1,7 @@
 #summary This page includes use cases of our project
 http://i.imgur.com/7UH0fHF.png
 
-#Use Case #1#
+##Use Case #1##
 
   * *Name:* Log In
   * *Actors:* Registered Users(both individuals & institutions)
@@ -16,7 +16,7 @@ http://i.imgur.com/7UH0fHF.png
    * If email and password are entered correct, user will be logged in to the system, home page will open and he/she will be able to access his/her profile page via home page.
    * If email and password doesn't match, user is going to be notified that email or password he/she entered is incorrect.
 
-=Use Case #2=
+##Use Case #2##
 
   * *Name:* Forgot Password
   * *Actors:* Registered Users(both individuals & institutions)
@@ -36,7 +36,7 @@ http://i.imgur.com/7UH0fHF.png
    * If username and password are entered correct, change your password page will open and Use Case #4 Change Password will work.
    * If username and password doesn't match, user is going to be notified that username or password he/she entered is incorrect.
 
-=Use Case #3=
+##Use Case #3##
 
   * *Name:* Create Account
   * *Actors:* Guests
@@ -74,7 +74,7 @@ http://i.imgur.com/7UH0fHF.png
    * If each field, provided by user, is OK and user wanted to create an *individual* account, system will create a new account, send a verification email to the user and notify the user to check his/her email account. 
    * If each field, provided by user, is OK and user wanted to create an *institutional* account, system will notify the user that he/she is going to be reached in order to verify their institutional profile. Account creation will not be completed until verification is done.
 
-=Use Case #4=
+##Use Case #4##
 
   * *Name:* Change Password
   * *Actors:* Registered Users(both individuals & institutions) 
@@ -96,7 +96,7 @@ http://i.imgur.com/7UH0fHF.png
    * If the passwords entered in *incorrect* format, user will be informed that passwords are not in the format and he/she is required to enter the passwords again. Changing password is not successful.
    * If each field, provided by user, is OK, system will notify the user his/her password is successfully changed. 
 
-=Use Case #5=
+##Use Case #5##
 
   * *Name:* Change Profile Picture
   * *Actors:* Registered Users(both individuals & institutions)
@@ -115,7 +115,7 @@ http://i.imgur.com/7UH0fHF.png
    * Profile page will open 
    * System will update the profile picture in the profile page
 
-=Use Case #6=
+##Use Case #6##
 
   * *Name:* Change Preferences
   * *Actors:* Registered Users(both individuals & institutions) 
@@ -133,7 +133,7 @@ http://i.imgur.com/7UH0fHF.png
    * System will remove the tag whose remove button is clicked.
   
 
-=Use Case #7=
+##Use Case #7##
 
   * *Name:* Add a Recipe
   * *Actors:* Registered Users(both individuals & institutions)
@@ -152,7 +152,7 @@ http://i.imgur.com/7UH0fHF.png
    * System will calculate the nutrients according to the added ingredients into the recipe.
    * System will store the recipe with the tags provided by users and calculated nutritional info in the database.
 
-=Use Case #8=
+##Use Case #8##
 
   * *Name:* Search for a Recipe
   * *Actors:* Guests/Registered Users(both individuals & institutions)
