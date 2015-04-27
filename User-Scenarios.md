@@ -1,143 +1,328 @@
-This page includes scenarios of "Acıktım" project.
+#summary This page includes use cases of our project
+http://i.imgur.com/7UH0fHF.png
 
-## SCENARIO 1
- * Person : Mustafa Yılmaz (A guest)
- * Task : Search and prepare a pre-workout energizer smoothie. 
- * User group : Sportive people who are very cautious on their diet.
+=Use Case #1=
 
-#### Personal Background: 
-Mustafa Yılmaz is from İstanbul, Turkey and 21 years old. He is an exchange student at Oxford University, studying Sociology. He works-out in school gym regularly and he pursues a healthy diet concentrated on fibre, fruit, low-fat based meals. He has no idea about Acıktım.
+  * *Name:* Log In
+  * *Actors:* Registered Users(both individuals & institutions)
+  * *Goal:* To log in to an account
+  * *Preconditions:*
+   * User shall have an active account
+  * *Steps:*
+   * User will enter email and password into the email and password fields in the home page.
+   * User will click to the Sign In button.
+   * System will check the email and password provided.
+  * *Post conditions:*
+   * If email and password are entered correct, user will be logged in to the system, home page will open and he/she will be able to access his/her profile page via home page.
+   * If email and password doesn't match, user is going to be notified that email or password he/she entered is incorrect.
 
-#### Pre-Scenario: 
-Mustafa will go to gym in 1 hour, so he wants a fruit based natural drink which be done pretty quickly to freshen himself up just before workout. He googles “fruit smoothie recipes” and finds Acıktım.com. On home page without registrating, He searches for “banana smoothie” and adds “. On the restrictions he chooses “preparetion time: short, fat: low, type: drink”. 
+=Use Case #2=
 
-#### Actions: 
-1.  Mustafa does not registrate at first
-1.  Near search bar, Mustafa adds preparation time tag ‘short’
-1.  Near search bar, Mustafa adds ingredients tag ‘low-fat’
-1.  Near search bar, Mustafa adds food type tag ‘drink’
-1.  He gets a very popular food item for a banana-honey-milk shake.
-1.  He clicks on the item and sees the details such as “image”, “instructions”, “ingredients”, “comments”
-1.  He prepares the shake and drinks it with joy.
-1.  Before he closes the webpage he notices that this recipe is added there by his ex-gym-mate “Oya”
-1.  So he wants to rate this recipe 5 stars but he gets a notification telling that he needs to registrate to rate.
-1.  He decides to register to the website, he fills the form quickly, and confirms the account via e-mail
-1.  Then he gaves the 5 star to the smoothie he just enjoyed, and he leaves a comment as well.
-1.  He follows “Oya”, closes web-page and goes to gym.
+  * *Name:* Forgot Password
+  * *Actors:* Registered Users(both individuals & institutions)
+  * *Goal:* To reset the old password & get a new password
+  * *Preconditions:*
+   * User shall have an active account & forgot his/her password
+  * *Steps:*
+   * User will click Forgot Password link.
+   * User will enter his/her email address in the forgot password window.
+   * User will click "Send a new password" button.
+   * System will reset the old password corresponding to the email provided by user.
+   * System will send a new automatically created password to the user's email.
+   * User will enter his/her username and new password into the username and password fields in the home page.
+   * User will click to the Sign In button.
+   * System will check the username and password provided.
+  * *Post conditions:*
+   * If username and password are entered correct, change your password page will open and Use Case #4 Change Password will work.
+   * If username and password doesn't match, user is going to be notified that username or password he/she entered is incorrect.
 
-## SCENARIO 2 =
- * Person : Başak Tamgacı (A Registered User)
- * Task : Check nutritional chart of an order from a restaurant
- * User group : Regular people who do not want to get fat
+=Use Case #3=
 
-#### Personal Background: 
-Başak Tamgacı is from Ankara, Turkey and 20 years old. She studies Psychology at Boğaziçi University and lives at Superdorm. She is sort of a gourmet. She likes to taste peculiar, bizarre foods. She is not a enthusiastic “healthy food” warrior but she would like to keep her form for summer.
+  * *Name:* Create Account
+  * *Actors:* Guests
+  * *Goal:* To create a new Account
+  * *Preconditions:*
+   * User shall have an active email account.
+  * *Steps:*
+   * User will click Sign Up button in the home page.
+   * User will select the type of its account. (individual or institutional)
+   * User will enter a username.
+   * User will enter his/her name.
+   * User will enter his/her surname.
+   * User will enter his/her email.
+   * User will confirm his/her email.
+   * User will enter his/her phone number.
+   * If the user selects Institutional account, he/she will enter the address of the institution.
+   * User will enter a password.
+   * User will confirm the password.
+   * User will enter his/her birthdate.
+   * User will enter his/her district.
+   * User will enter his/her city.
+   * User will enter his/her country.
+   * User will add his/her photo.
+   * User will add his/her preferences as semantic tags.
+   * User will click "Create a new account" button.
+   * System will check whether the *email* provided by user is not registered before.
+   * System will check whether the *username* provided by user is not registered before.
+   * System will check whether two passwords match. 
+   * System will check whether passwords are entered in the correct format.
+  * *Post conditions:*
+   * If the username is registered before user will be informed that the user name he/she entered is used by another account and he/she is required to enter the passwords again. Account creation cannot be completed.
+   * If the email is registered before user will be informed that the email he/she entered is used by another account and he/she is required to enter the passwords again. Account creation cannot be completed. 
+   * If two passwords don't match to each other, user will be informed that passwords don't match and he/she is required to enter the passwords again. Account creation cannot be completed.
+   * If the passwords entered in *incorrect* format, user will be informed that passwords are not in the format and he/she is required to enter the passwords again. Account creation cannot be completed.
+   * If each field, provided by user, is OK and user wanted to create an *individual* account, system will create a new account, send a verification email to the user and notify the user to check his/her email account. 
+   * If each field, provided by user, is OK and user wanted to create an *institutional* account, system will notify the user that he/she is going to be reached in order to verify their institutional profile. Account creation will not be completed until verification is done.
 
-#### Pre-Scenario: 
-One day she is preparing for a mid-term in her room alone. She gets hungry, and decides to order food from a restaurant called “Limonata”. She wants her food not to have extreme-amount of carbohydrate. The idea to check this restaurant on Acıktım pops into her mind.
+=Use Case #4=
 
-#### Actions:   
-1.  She opens Acıktım.com, writes her e-mail address and password and logs into the website 
-1.  She searches the restaurant’s name on the search bar
-1.  Luckily the restaurant indeed have a verified account on Acıktım.
-1.  She clicks on the restaurant and gets details about it.
-1.  She sees their menu, clicks on it and gets the list of food by them.
-1.  She chooses “Kholodets” (Jelly with meat) because it looks very unusual.
-1.  The page displays it’s ingredients, as well as nutritional values.
-1.  She decides that this meal has acceptable amount of fat, so she decides to buy.
-1.  On the same page she sees phone number of the restaurant, she calls and orders “Kholodets”.
-1.  When she gets the meal, she takes photo and uploads it on “Instagram” with a text related to her midterm
-1.  She enjoys the food and likes that she discovered a new food she can order regularly. 
-1.  She starts to follow the restaurant to know when they introduce new meals.
-1.  She leaves a positive comment on “Kholodets” item of the restaurant.
+  * *Name:* Change Password
+  * *Actors:* Registered Users(both individuals & institutions) 
+  * *Goal:* To change password 
+  * *Preconditions:*
+   * User shall have an active account.
+   * User shall be logged in to his/her account.
+  * *Steps:*
+   * User will click Settings link. 
+   * User will click Change Password link in the settings page.
+   * User will see new password and retype password fields
+   * User will enter a new password.
+   * User will retype the new password.
+   * User will click Change button.
+   * System will check whether two passwords match. 
+   * System will check whether passwords are entered in the correct format.
+  * *Post conditions:*
+   * If two passwords don't match to each other, user will be informed that passwords don't match and he/she is required to enter the passwords again. Changing password is not successful.
+   * If the passwords entered in *incorrect* format, user will be informed that passwords are not in the format and he/she is required to enter the passwords again. Changing password is not successful.
+   * If each field, provided by user, is OK, system will notify the user his/her password is successfully changed. 
 
-## SCENARIO 3 
- * Person : Burak Yılmaz (guest)
- * Task :  Search and find a recipe for a dinner of two
- * User Group : People who doesn’t know how to cook.
+=Use Case #5=
 
-#### Personal Background:  
-Burak Yılmaz is a football player in Galatasaray. He is 29 years old, lives with his wife in İstanbul. He likes to eat low-fat but delicious food. He barely knows how to cook.
+  * *Name:* Change Profile Picture
+  * *Actors:* Registered Users(both individuals & institutions)
+  * *Goal:* To change profile picture with an existing one
+  * *Preconditions:*
+   * User shall have an active account.
+   * User shall be logged in to his/her account.
+  * *Steps:*
+   * User will click My Profile button
+   * User will click Edit My Profile button
+   * User will click Change my photo link
+   * User will be asked to choose a photo from his/her photo library
+   * User will pick a photo
+   * User will click change button
+  * *Post conditions:*
+   * Profile page will open 
+   * System will update the profile picture in the profile page
 
-#### Pre-Scenario: 
-He has a wife for 2 years and this night is their anniversery of marriage. Burak wants to surprise her wife by preparing a dinner for her because he doesn’t have much time to spend with her other days since he travels a lot for football matches. He wants to prepare a delicious food but also wants it healthy as possible since he is a football player. One of his friends offers him the Acıktım. This is his first time.
+=Use Case #6=
 
-#### Actions: 
-1.  Burak enters the website as a guest.
-1.  He realizes a search button and enters “dinner for two”.
-1.  A list of results comes up but he doesn’t figure out which one to choose.
-1.  Then he makes an advanced search by entering criterias as “low fat, dinner, rated more than 8/10, easy to cook”
-1.  A list of of results comes up again and he clicks order by rate.
-1.  He views “Chicken Breasts with Mushroom Cream Sauce”.
-1.  He reads comments and likes the recipe.
-1.  He reads the recipe and starts to cook.
-1.  Then he wants to rate it but site informs that he has to login to rate.
-1.  He gives up for rating and leaves the site.
+  * *Name:* Change Preferences
+  * *Actors:* Registered Users(both individuals & institutions) 
+  * *Goal:* To change food preferences 
+  * *Preconditions:*
+   * User shall have an active account.
+   * User shall be logged in to his/her account.
+  * *Steps:*
+   * User will click My Profile button.
+   * User will write a name for the new tag in order to add a new one to the preferences list. 
+   * User click add button.
+   * User will click remove button of a specific tag to remove from his/her food preferences list. 
+  * *Post conditions:*
+   * System will add the new tag.
+   * System will remove the tag whose remove button is clicked.
+  
 
-## SCENARIO 4 =
- * Person : Kaya Akıncı (A Guest User )
- * Task : Check if some specific foods contain gluten or not
- * User group : People with allergies to some specific ingredients.
+=Use Case #7=
 
-#### Personal Background: 
-Kaya Akıncı is 38 years old and from İzmir, Turkey. Last year he found out that he has allergy to a protein group called “gluten” which is mainly contained in wheat. Therefore he always needs to be careful at what he is eating.
+  * *Name:* Add a Recipe
+  * *Actors:* Registered Users(both individuals & institutions)
+  * *Goal:* To uploade your new recipe to the system. 
+  * *Preconditions:*
+   * User shall log in to the system.
+  * *Steps:*
+   * User will click the “add recipe” section.
+   * User will go to the adding recipe page.
+   * User will enter a name for the recipe on this page
+   * User will choose a category for the recipe.
+   * User will add tags for the recipe
+   * User will add ingredients in the recipe and enter their amount.
+   * User will be able to add  pictures if he/she wants.
+  * *Post conditions:*
+   * System will calculate the nutrients according to the added ingredients into the recipe.
+   * System will store the recipe with the tags provided by users and calculated nutritional info in the database.
 
-#### Pre-Scenario: 
-One day he is in bus and he is going to home. He knew that there was “Altın Günü” at home today, so he’s excited to eat food that is prepared for “Altın Günü”. Then he notices that they probably contain gluten because of they are mostly “Börek”. 10 minutes after, while he was checking Twitter he sees an hashtag telling how versatile and awesome Acıktım.com is. He immediately goes to Google Play Store on his phone, searches and downloads Acıktım.
+=Use Case #8=
 
-#### Actions:  
-1.  He opens the mobile application, he sees the home page and log in form, the app looks pretty neat !
-1.  He creates and account and confirms via e-mail 
-1.  He opens the app again and by using side menu he navigates to his profile page
-1.  He adds a photo from his phone to his profile page and edits some info on his page
-1.  Then he navigates to advanced search section via side menu
-1.  He notices that app has tagging system for more specific searches
-1.  He tries some example searches out and gets used to tagging search
-1.  Then he searches for “Börek” with tag “gluten-free”. He gets many results
-1.  He checks them out and hopes that his wife cooked these gluten-free types of “börek”.
-1.  He adds some of these meals to his favorites list.
-1.  He sees people who commented on these gluten-free meals and starts to follow them
-1.  He goes to his profile page and adds “gluten-free” tag to his preferred restrictions list.
-1.  When he arrives at home, wife surprises him with gluten-free “börek”s, they taste amazing!
+  * *Name:* Search for a Recipe
+  * *Actors:* Guests/Registered Users(both individuals & institutions)
+  * *Goal:* To find a recipe 
+  * *Preconditions:*
+   * System shall provide a search box that can be accessible from every pages
+  * *Steps:*
+   * User/guest will enter a text on the search box.
+   * User/guest will click search button.
+  * *Post conditions:*
+   * System will return filtered results based on his/her food preferences and food restrictions by *default* for registered users.
+   * System will return filtered results based on ratings for guests.
 
-## SCENARIO 5
- * Person : Mehmet Yaşin(registered user)
- * Task : Writing comments about foods mobile
- * User Group : Gourmets who love food
+=Use Case #9=
 
-#### Personal Background: 
-Mehmet Yaşin is a journalist and a gourmet who has a tv show about ethnic cuisine of anatolia. He is an experienced user who writes comments about foods on Acıktım.com and gets many likes.
+  * *Name:* Advanced Search for a Recipe
+  * *Actors:* Guests/Registered Users(both individuals & institutions)
+  * *Goal:* To search recipes in detail
+  * *Preconditions:*
+   * System shall provide a search box that can be accessible from every pages
+  * *Steps:*
+   * User/guest will enter a text on the search box.
+   * User/guest will click search button.
+   * Registered User will see filtered results based on his/her food preferences and food restrictions
+   * Guests will see filtered results based on ratings.
+   * User/guest will click advanced search button to open advanced search filtering panel.
+   * User/guest will be able to filter the results *more* by selecting tags, or choosing calory, fat, protein, sugar, cost values from the panel.
+   * User/guest will be able to remove tags used to filter the results.
+  * *Post conditions:*
+   * System will return filtered results based on his/her food preferences and food restrictions by *default* (for ex. high protein based results for a user who prefers high protein food)
+   * System will return filtered results in a descending order according to the ratings.
+   * System will add the search options to user’s historical data to offer him more accurate recipes.
 
-#### Pre-Scenario: 
-Mehmet visits Trabzon for his TV show episode and tastes some traditional food in a local restaurant. He learns that the restaurant has an institutional account at Acıktım.com. He likes the “Kuşbaşılı Kaşarlı Pide” so much that he wants to rate and comment the food immediately.
+=Use Case #10=
 
-#### Actions: 
-1.  Mehmet opens the Acıktım in his mobile phone.
-1.  He searches the restaurant.
-1.  He finds the “Kuşbaşılı Kaşarlı Pide” in the profile of the restaurant.
-1.  He rates food 10/10.
-1.  He writes a good comment about its taste and also adds a photo of himself with the food in the comment.
-1.  1 hour later he checks his comments and sees he got 20 upvotes for his comment from who are following his account.
+  * *Name:* View Recipe Details
+  * *Actors:* Guests/Registered Users(both individuals & institutions)
+  * *Goal:* To see more information about the recipe. 
+  * *Preconditions:*
+   * System shall provide a page that contains all about the recipe
+  * *Steps:*
+   * User will click one of the recipe on the searching page.
+  * *Post conditions:*
+   * System will list all the ingredients and nutritional data about that recipe.
+   * System will show shared comments to this recipe.
+   * System will show similar recipe options based on semantic tags of the recipe itself under the "You might also enjoy" part for guests.
+   * System will show other recipe options based on not only semantic tags of the recipe but also user preferences & restrictions under the "You might also enjoy" part for registered users.
+   * If the user is a registered user, system will enable user to add a comment, like or share the recipe.
 
-## SCENARIO 6 
- * Person : Mutfak(Institution)
- * Task : Uploading daily menu
- * User Group : Institutions who have daily menus
+=Use Case #11=
 
-#### Personal Background: 
-Mutfak is a small restaurant around Boğaziçi University. It provides homemade foods to its customers and has daily menus.
+  * *Name:* Add a comment to a recipe
+  * *Actors:* Registered Users(both individuals & institutions)
+  * *Goal:* To add comments or rate the recipes 
+  * *Preconditions:*
+   * User shall log in to the system.
+   * There shall be a rate-able recipe in the system
+  * *Steps:*
+   * User will open the recipe which he/she wants to add comment.
+   * User will add comment and click “add comment” button.
+  * *Post conditions:*
+   * System will add the new comment under the recipe details provided with the profile of the rater.
 
-#### Pre-Scenario: 
-Mutfak's employee Aslı is responsible for updating daily menus of Mutfak everyday. She has gone working at morning and learned the menu of the day. Now she needs to put it on the profile of the institution so their followers can see it.
+=Use Case #12=
 
-#### Actions: 
-1.  Aslı log ins to the system as Mutfak(institution).
-1.  Clicks profile section.
-1.  Selects upload menu of the day.
-1.  Then she writes the names of the foods.
-1.  She adds the ingredients and system computes its nutritional values.
-1.  She tags food whether they contain an allergic nutrition or not.
-1.  She adds the recipes which is an optional choose.
-1.  She also mentions how much time it takes to cook a specific food.
-1.  She completes the editing and clicks shares so followers can see, rate and comment about it.
-1.  During the day she checks the comments and replies the questions from customers.
+  * *Name:* Follow an individual
+  * *Actors:* Registered Users(both individuals & institutions)
+  * *Goal:* To add a following relation 
+  * *Preconditions:*
+   * User shall log in to the system.
+   * There shall be another user rate-able in the system
+  * *Steps:*
+   * User will search for a user from the search area.
+   * User will decide whom to follow from search results. 
+   * User will click "follow" for the individual he would like to follow.
+  * *Post conditions:*
+   * System will keep this relationship.
+   * System will make each user to be able to see each other's sharing.
+
+
+=Use Case #13=
+
+  * *Name:* Follow an institution
+  * *Actors:* Registered Users(both individuals & institutions)
+  * *Goal:* To add a following relation 
+  * *Preconditions:*
+   * User shall log in to the system.
+   * There shall be another institutional user rate-able in the system
+  * *Steps:*
+   * User will click institutions tab button.
+   * User will decide which institution to follow from search results. 
+   * User will choose "follow" option in the page.
+  * *Post conditions:*
+   * System will keep this relationship.
+   * System will make each user to be able to see each other's sharing.
+
+=Use Case #14=
+
+  * *Name:* Add to daily consumed list
+  * *Actors:* Registered Users(only individuals)
+  * *Goal:* To add nutritional values of the food consumed during a day. 
+  * *Preconditions:*
+   * User shall log in to the system.
+   * User shall take some food from the recipes in the system
+  * *Steps:*
+   * User will find an existing recipe from the system or provide a new recipe with his/her own.
+   * User will click "Add to daily consumed list" button.
+  * *Post conditions:*
+   * Based on the nutritional data of the recipe, system will calculate the nutrient distribution of the recipe consumed in that day.
+   * System will update user's daily nutrient distribution graph and show to the user 
+   * System will show a pie chart for the distribution data. Percentages of protein,carbohydrate and fat  will be shown with different colors in the chart.
+
+=Use Case #15=
+
+  * *Name:* View the Menu
+  * *Actors:* Guests/Registered Users(both individuals & institutions)
+  * *Goal:* To see the details of a Menu 
+  * *Preconditions:*
+   * System shall provide Institutions tab button.
+  * *Steps:*
+   * User/guest will click Institutions button.
+   * Registered Users will see the Institutions list ordered according to their preferences and location.
+   * Guests will see the Institutions list ordered according to the rankings.
+   * User/guest will click to view menu button to see menu provided by the institution.
+  * *Post conditions:*
+   * System will show menu to the user.
+
+=Use Case #16=
+
+  * *Name:* Rate a Food Provider
+  * *Actors:* Registered Users(only individuals)
+  * *Goal:* To rate a provider to show people how good this provider is
+  * *Preconditions:*
+   * System shall provide rating system includes cleanliness,taste, and price
+  * *Steps:*
+   * User will enter points over 10 to rate these features.
+   * User will click rate button.
+  * *Post conditions:*
+   * System will add these ratings to the provider profile page.
+
+=Use Case #17=
+
+  * *Name:* Add a Comment to a Food Provider
+  * *Actors:* Registered Users(only individuals)
+  * *Goal:* To add a comment to provider to show people how good this provider is
+  * *Preconditions:*
+   * System shall provide add comment part
+  * *Steps:*
+   * User will enter a comment to that part
+   * User will click add comment button.
+  * *Post conditions:*
+   * System will add these comments to the provider profil page
+
+=Use Case #18=
+
+  * *Name:* Add a Menu
+  * *Actors:* Registered Users(only institutions)
+  * *Goal:* To upload your new menu to the system. 
+  * *Preconditions:*
+   * User shall log in to the system.
+  * *Steps:*
+   * User will click the “add menu” section.
+   * User will go to the adding recipe page.
+   * User will enter a name for the recipe on this page
+   * User will choose a category for the recipe.
+   * User will add tags for the recipe
+   * User will add ingredients in the recipe and enter their amount.
+   * User will be able to add  pictures if he/she wants.
+   * User should do these steps all the recipes which belongs to this menu
+   * User should also enter a price for each recipe
+  * *Post conditions:*
+   * System will calculate the nutrients according to the added ingredients into the recipe.
+   * System will store the menu with the tags provided by users and calculated nutritional info in the database.
