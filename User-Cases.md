@@ -1,7 +1,7 @@
 #summary This page includes use cases of our project
 http://i.imgur.com/7UH0fHF.png
 
-=Use Case #1=
+#Use Case #1#
 
   * *Name:* Log In
   * *Actors:* Registered Users(both individuals & institutions)
