@@ -13,7 +13,7 @@ The guiding page of our project.
    * [Web Mockups](https://github.com/bounswe2015group2/bounswe2015group2/wiki/WebMockups)
    * [Mobile Mockups](https://github.com/bounswe2015group2/bounswe2015group2/wiki/MobileMockups)
  * Diagrams
-   * [Sequence Diagrams]()
+   * [Sequence Diagrams](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Sequence-Diagrams)
    * [Class Diagram](https://github.com/bounswe2015group2/bounswe2015group2/wiki/ClassDiagram)
  * Research Topics
    * [Building Android Application](https://github.com/bounswe2015group2/bounswe2015group2/wiki/BuildingAndroidApplication)
