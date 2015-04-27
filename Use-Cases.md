@@ -1,6 +1,6 @@
 ##Summary##
  This page includes use cases of our project
-[http://i.imgur.com/7UH0fHF.png]
+[![](http://i.imgur.com/7UH0fHF.png)]
 
 ##Use Case #1##
 
