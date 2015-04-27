@@ -16,7 +16,7 @@ The guiding page of our project.
    * [Sequence Diagrams]()
    * [Class Diagram](https://github.com/bounswe2015group2/bounswe2015group2/wiki/ClassDiagram)
  * Research Topics
-   * [Building Android Application]()
+   * [Building Android Application](https://github.com/bounswe2015group2/bounswe2015group2/wiki/BuildingAndroidApplication)
    * [Crowd Sourcing](https://github.com/bounswe2015group2/bounswe2015group2/wiki/CROWDSOURCING)
    * [Semantic Tagging and Searching](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Semantic-Tagging-and-Searching)
  * Meeting Notes
