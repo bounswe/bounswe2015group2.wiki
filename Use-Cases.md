@@ -1,4 +1,5 @@
-#summary This page includes use cases of our project
+##summary##
+ This page includes use cases of our project
 http://i.imgur.com/7UH0fHF.png
 
 ##Use Case #1##
@@ -166,7 +167,7 @@ http://i.imgur.com/7UH0fHF.png
    * System will return filtered results based on his/her food preferences and food restrictions by *default* for registered users.
    * System will return filtered results based on ratings for guests.
 
-=Use Case #9=
+##Use Case #9##
 
   * *Name:* Advanced Search for a Recipe
   * *Actors:* Guests/Registered Users(both individuals & institutions)
@@ -186,7 +187,7 @@ http://i.imgur.com/7UH0fHF.png
    * System will return filtered results in a descending order according to the ratings.
    * System will add the search options to user’s historical data to offer him more accurate recipes.
 
-=Use Case #10=
+##Use Case #10##
 
   * *Name:* View Recipe Details
   * *Actors:* Guests/Registered Users(both individuals & institutions)
@@ -202,7 +203,7 @@ http://i.imgur.com/7UH0fHF.png
    * System will show other recipe options based on not only semantic tags of the recipe but also user preferences & restrictions under the "You might also enjoy" part for registered users.
    * If the user is a registered user, system will enable user to add a comment, like or share the recipe.
 
-=Use Case #11=
+##Use Case #11##
 
   * *Name:* Add a comment to a recipe
   * *Actors:* Registered Users(both individuals & institutions)
@@ -216,7 +217,7 @@ http://i.imgur.com/7UH0fHF.png
   * *Post conditions:*
    * System will add the new comment under the recipe details provided with the profile of the rater.
 
-=Use Case #12=
+##Use Case #12##
 
   * *Name:* Follow an individual
   * *Actors:* Registered Users(both individuals & institutions)
@@ -233,7 +234,7 @@ http://i.imgur.com/7UH0fHF.png
    * System will make each user to be able to see each other's sharing.
 
 
-=Use Case #13=
+##Use Case #13##
 
   * *Name:* Follow an institution
   * *Actors:* Registered Users(both individuals & institutions)
@@ -249,7 +250,7 @@ http://i.imgur.com/7UH0fHF.png
    * System will keep this relationship.
    * System will make each user to be able to see each other's sharing.
 
-=Use Case #14=
+##Use Case #14##
 
   * *Name:* Add to daily consumed list
   * *Actors:* Registered Users(only individuals)
@@ -265,7 +266,7 @@ http://i.imgur.com/7UH0fHF.png
    * System will update user's daily nutrient distribution graph and show to the user 
    * System will show a pie chart for the distribution data. Percentages of protein,carbohydrate and fat  will be shown with different colors in the chart.
 
-=Use Case #15=
+##Use Case #15##
 
   * *Name:* View the Menu
   * *Actors:* Guests/Registered Users(both individuals & institutions)
@@ -280,7 +281,7 @@ http://i.imgur.com/7UH0fHF.png
   * *Post conditions:*
    * System will show menu to the user.
 
-=Use Case #16=
+##Use Case #16##
 
   * *Name:* Rate a Food Provider
   * *Actors:* Registered Users(only individuals)
@@ -293,7 +294,7 @@ http://i.imgur.com/7UH0fHF.png
   * *Post conditions:*
    * System will add these ratings to the provider profile page.
 
-=Use Case #17=
+##Use Case #17##
 
   * *Name:* Add a Comment to a Food Provider
   * *Actors:* Registered Users(only individuals)
@@ -306,7 +307,7 @@ http://i.imgur.com/7UH0fHF.png
   * *Post conditions:*
    * System will add these comments to the provider profil page
 
-=Use Case #18=
+##Use Case #18##
 
   * *Name:* Add a Menu
   * *Actors:* Registered Users(only institutions)
