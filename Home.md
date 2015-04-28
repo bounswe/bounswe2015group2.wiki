@@ -40,7 +40,7 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 
 # Research Topics
 * [Building Android Application](https://github.com/bounswe2015group2/bounswe2015group2/wiki/BuildingAndroidApplication)
-* [Crowd Sourcing]()
+* [Crowd Sourcing](https://github.com/bounswe2015group2/bounswe2015group2/wiki/CROWDSOURCING)
 * [Semantic Tagging and Searching](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Semantic-Tagging-and-Searching)
 
 # Team Members
