@@ -1,4 +1,4 @@
-This page includes scenarios about the "we are what we eat" project.
+This page includes scenarios about the "Acıktım" project.
 
 ## SCENARIO 1
  * Person : Mustafa Yılmaz (A guest)
