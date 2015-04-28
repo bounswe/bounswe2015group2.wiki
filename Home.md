@@ -10,7 +10,7 @@ In today's world, we are provided with a wide range of foods not only by food pr
 This project is an **awareness tool** and **nutritional assistant** for its users while linking them according to their **food social network**.
 
 # Project Documents
-* [User Stories]()
+* [User Stories](https://github.com/bounswe2015group2/bounswe2015group2/wiki/User-Stories)
 * [Domain Analysis](https://github.com/bounswe2015group2/bounswe2015group2/wiki/DomainAnalysisOfTheProject)
 * [Requirements](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Requirements)
 * [User Scenarios](https://github.com/bounswe2015group2/bounswe2015group2/wiki/User-Scenarios)
