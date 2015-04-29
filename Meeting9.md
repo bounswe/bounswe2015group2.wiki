@@ -4,7 +4,7 @@ It was the report of meeting held in Problem Session on March 25th, 2015.
 
 **Location:** ETA-A5
 
-**Attendance:** Murat Cenk Batman, Sıla Güler,Onur Eken, Can Tunca, Alp Kındıroğlu
+**Attendance:** Murat Cenk Batman, Sıla Güler,Onur Eken,Uğur Tombul, Can Tunca, Alp Kındıroğlu
 
 **Scope**:
  * Evaluation of requirements, use case, class and sequence diagrams, user scenarios
