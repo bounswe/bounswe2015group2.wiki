@@ -1,4 +1,4 @@
-It was the report of meeting held in May 3rd,2015.
+It was the report of meeting held in May 2nd,2015.
 
 **Subject:** Review general project 
 
