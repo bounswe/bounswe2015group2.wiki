@@ -3,7 +3,7 @@ Welcome to the bounswe2015group2 wiki!
 This is a Google Code page for the course CMPE 352 taught in Boğaziçi University. We are Group 2.
 # Project Description
 
-[[http://www.kosherhomeschool.org/wp-content/uploads/2015/01/aa-kids-healthy-eat.jpg]]
+[[http://i.imgur.com/7ItYRfh.jpg]]
 
 In today's world, we are provided with a wide range of foods not only by food provider companies, but also by lots of restaurants, cafes etc. But, we can't decide what to eat or what to cook because we have little information about nutrients of a food. In order to come up with a solution to this problem, we are going to develop a crowd sourcing application linking the food providers and consumers of food based on healthy data.
 
@@ -60,3 +60,5 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 * [Sıla Güler](https://github.com/bounswe2015group2/bounswe2015group2/wiki/SilaGuler)
 * [Uğur Tombul](https://github.com/bounswe2015group2/bounswe2015group2/wiki/UgurTombul)
 * [Öykü Yılmaz](https://github.com/bounswe2015group2/bounswe2015group2/wiki/OykuYilmaz)
+# Others
+* [Mathematical Operations](https://github.com/bounswe/bounswe2015group2/wiki/Mathematical-Operations)
