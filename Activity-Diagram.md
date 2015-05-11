@@ -1,1 +1,1 @@
-[url=http://hizliresim.com/XvkAPR][img]http://i.hizliresim.com/XvkAPR.png[/img][/url]
+"http://i.hizliresim.com/XvkAPR.png"
