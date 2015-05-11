@@ -16,6 +16,7 @@ The guiding page of our project.
  * Diagrams
    * [Sequence Diagrams](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Sequence-Diagrams)
    * [Class Diagram](https://github.com/bounswe2015group2/bounswe2015group2/wiki/ClassDiagram)
+   * [Activity Diagram (https://github.com/bounswe/bounswe2015group2/wiki/Activity-Diagram)
  * Research Topics
    * [Building Android Application](https://github.com/bounswe2015group2/bounswe2015group2/wiki/BuildingAndroidApplication)
    * [Crowd Sourcing](https://github.com/bounswe2015group2/bounswe2015group2/wiki/CROWDSOURCING)
