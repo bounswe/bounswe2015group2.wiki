@@ -29,6 +29,7 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 * [Activity Diagrams] (https://github.com/bounswe/bounswe2015group2/wiki/Activity-Diagram)
 
 # Meeting Notes
+* [Meeting 14 - Week 13 (11.05.2015)](https://github.com/bounswe/bounswe2015group2/wiki/Meeting14)
 * [Meeting 13 - Week 12 (05.05.2015)](https://github.com/bounswe/bounswe2015group2/wiki/Meeting13)
 * [Meeting 12 - Week 11 (03.05.2015)](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Meeting12)
 * [Meeting 11 - Week 11 (02.05.2015)](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Meeting11)
