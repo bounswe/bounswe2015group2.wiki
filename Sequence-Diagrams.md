@@ -46,7 +46,7 @@
 ![http://i.imgur.com/tAtSRyO.png](http://i.imgur.com/tAtSRyO.png)
 
 ### **14. Sequence diagram of "Adding a menu" use case** ###
-http://i.imgur.com/aFiudfg.png?1
+![http://i.imgur.com/aFiudfg.png?1]
 
 ### **15. Sequence diagram of "Follow a Friend or an Institution" use case** ###
 ![http://i.imgur.com/XRHsdac.png](http://i.imgur.com/XRHsdac.png)
