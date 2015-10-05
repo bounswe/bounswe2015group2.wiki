@@ -63,9 +63,9 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 * [Sıla Güler](https://github.com/bounswe2015group2/bounswe2015group2/wiki/SilaGuler)
 * [Uğur Tombul](https://github.com/bounswe2015group2/bounswe2015group2/wiki/UgurTombul)
 * [Öykü Yılmaz](https://github.com/bounswe2015group2/bounswe2015group2/wiki/OykuYilmaz)
-* [Barış Kaya]
-* [Deniz Baloğlu]
-* [Cafer Tayyar Yörük]
+* [Barış Kaya]()
+* [Deniz Baloğlu]()
+* [Cafer Tayyar Yörük]()
 
 # Others
 * [Mathematical Operations](https://github.com/bounswe/bounswe2015group2/wiki/Mathematical-Operations)
