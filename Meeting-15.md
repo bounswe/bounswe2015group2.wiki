@@ -1,4 +1,5 @@
 This is the report of meeting held in August 30th,2015.
+
 **Subject:**  Reviewing the requirements and changing the requirements. Reviewing the project plan. Explaining the project to the new comers. Choosing a communicator.
 
 **Location:** New Hall Çatı Restaurant.
