@@ -44,7 +44,7 @@ This project is an awareness tool and nutritional assistant for its users while 
 
 * 1. User Requirements
   * 1.1. Unregistered Users
-    * 1.1.1. Individuals shall be able to do search with advanced search options with tags including location of the restaurant, meals, and ingredients (e.g. carbohydrate level, fat level, protein level, vitamin level, mineral level etc.)
+    * 1.1.1. Individuals shall be able to do search with advanced search options with tags including meals, and ingredients (e.g. carbohydrate level, fat level, protein level, vitamin level, mineral level etc.)
     * 1.1.2 Individuals shall be able to search for consumers, providers, recipes and menus.
   * 1.2. Registered Users
     * 1.2.1. Individuals
@@ -52,7 +52,7 @@ This project is an awareness tool and nutritional assistant for its users while 
       * 1.2.1.2. Individuals shall be provided with filtered results according to their preferences when they make a search.
       * 1.2.1.3. Individuals shall be able to follow other users.
       * 1.2.1.4. Individuals shall be able to comment each others posts.
-      * 1.2.1.5. Individuals shall be able to specify their food preferences, such as allergies, dietary restrictions, likes, dislikes.
+      * 1.2.1.5. Individuals shall be able to specify their food preferences, such as allergies, dietary restrictions, dislikes.
       * 1.2.1.6. Individuals shall see their preferred food.
       * 1.2.1.7. Individuals shall be able to disable their preferences to make specific searches.
       * 1.2.1.8. Individuals shall be able to add items of interest such as ingredients, ready food and recipes to their favorite recipes
@@ -60,35 +60,28 @@ This project is an awareness tool and nutritional assistant for its users while 
       * 1.2.1.10. Individuals shall be able to track their nutritional intake by providing a list of what they have eaten. 
       * 1.2.1.11. Individuals shall be able to provide semantic tags for recipes.
     * 1.2.2. Institutions
-      * 1.2.2.1. The Institutions account shall need a verification. 
-      * 1.2.2.2. Institutions shall have subtypes as canteens, cafeterias, restaurants
-      * 1.2.2.3. The Institutions shall give nutrition information about the food that they are serving.
-      * 1.2.2.4. Institutions shall be able to provide recipes.
-      * 1.2.2.5. Institutions  shall be able to publish menus linked to the nutritional information.
-      * 1.2.2.6. Institutions shall be able to follow other users.
-      * 1.2.2.7. Institutions shall be able to comment on other posts.
+      * 1.2.2.1. The Institutions shall give nutrition information about the food that they are serving.
+      * 1.2.2.2. Institutions shall be able to provide recipes.
+      * 1.2.2.3. Institutions shall be able to publish menus linked to the nutritional information.
+      * 1.2.2.4. Institutions shall be able to follow other users.
+      * 1.2.2.5. Institutions shall be able to comment on other posts.
 * 2. System Requirements
   * 2.1. Functional Requirements
-    * 2.1.1. The System shall respond according to user preferences which it learns in time.
-    * 2.1.2. The system shall have a filtering system for food restrictions working. 
-    * 2.1.3. The system shall recommend ingredients, recipes, and locations to eat to users based on their food preferences and food social network.
-    * 2.1.4. The system shall give location-based suggestions.
-    * 2.1.5. The system shall only enable a user to make a contribution after he or she is logged in.
-    * 2.1.6. The system shall show nutrients both in macro and micro levels.
-    * 2.1.7. The system shall allow a user to follow another user without a permission.
-    * 2.1.8. The system shall rank the results of the users queries in accordance with their preferences and filter them according to the users restrictions.
-    * 2.1.9. The rating system shall enable users to rate the institution from different aspects.
-    * 2.1.10. The system shall prevent fake evaluations by enabling its users to rate the raters.
-    * 2.1.11. The system shall warn the users about their restricted food preferences by highlighting the corresponding tag in the recipe detail page
-    * 2.1.12. The system shall retrieve the nutritional value of raw and packaged food from the open data sources.
-    * 2.1.13. The system shall provide institutions with reports that provide user feedback associated with the food they provide.
+    * 2.1.1. The system shall have a filtering system for food restrictions working.
+    * 2.1.2. The system shall only enable a user to make a contribution after he or she is logged in.
+    * 2.1.3. The system shall show nutrients both in macro and micro levels.
+    * 2.1.4. The system shall allow a user to follow another user without a permission.
+    * 2.1.5. The system shall filter them according to the users restrictions.
+    * 2.1.6. The rating system shall enable users to rate the institution.
+    * 2.1.7. The system shall warn the users about their restricted food preferences by warning the user that the recipe contains an allergic ingredient.
+    * 2.1.8. The system shall retrieve the nutritional value of raw and packaged food from the open data sources.
+    * 2.1.9. The system shall provide institutions with reports that provide user feedback associated with the food they provide.
   * 2.2. Non-Functional Requirements
     * 2.2.1. Security
       * 2.2.1.1. The system shall enable its user to make decision whether to isolate food-related informations, recipes etc. provided by themselves from another user upon their decisions.
       * 2.2.1.2. The system shall assure the safety of the credentials of the users, provided that even developers or administrators of the project are not able to access credentials’ data.
     * 2.2.2. Usability
-      * 2.2.2.1. The system shall have a tutorial tour to new users.
-      * 2.2.2.2. The system shall be easily used by users who are older than 16 years old.
+      * 2.2.2.1. The system shall be easily used by users who are older than 16 years old.
     * 2.2.3 Portability
       * 2.2.3.1. The system shall have a web front-end and should work on the following web browsers 
         * Google Chrome - Versions later than or equal to 41.0.2272.101
