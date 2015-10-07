@@ -6,10 +6,10 @@ It was the report of meeting held in May 11th,2015.
 
 **Attendance:**  Murat Cenk Batman, Sıla Güler, Serhat İlbey, Uğur Tombul, Behlülcan Mert Çotuk
 
-**Scope**:
+**Scope:**
  * Homework 9 
 
-**Action Items**
+**Action Items:**
  * We decided to use UMlet program as a development environment.
  * We drew one activity diagram that is about creating a recipe.
  
