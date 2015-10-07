@@ -1,4 +1,4 @@
-This is the report of meeting held in September 30th,2015.
+This is the report of meeting held in September 30th, 2015.
 
 **Subject:**  Reviewing the project
 
