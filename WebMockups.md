@@ -12,7 +12,7 @@ Below there exist different web mockups for Acıktım
 ![](http://2.1m.yt/Kzvu7-VZa.png)
 
 **1.4.He would like to see the details of the recipe to cook for lunch and select one of the search results. Then food/recipe detail page opened**
-![](http://2.1m.yt/01nvQLCl-.png)
+![](http://4.1m.yt/pKrksmi6c.png)
 
 **1.5.In order to see the nutritional information of the recipe, user clicked to the See Nutrition Information Button**
 ![](http://2.1m.yt/01nvQLCl-.png)
