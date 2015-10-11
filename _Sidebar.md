@@ -22,6 +22,7 @@ The guiding page of our project.
    * [Crowd Sourcing](https://github.com/bounswe2015group2/bounswe2015group2/wiki/CROWDSOURCING)
    * [Semantic Tagging and Searching](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Semantic-Tagging-and-Searching)
  * Meeting Notes
+   * [Customer Meeting 1 - Week 2 of Term 2 (08.10.2015)] (https://github.com/bounswe/bounswe2015group2/wiki/Customer-Meeting-1)
    * [Meeting 15 - Week 1 of Term 2 (30.08.2015)] (https://github.com/bounswe/bounswe2015group2/wiki/Meeting-15)
    * [Meeting 14 - Week 13 (11.05.2015)](https://github.com/bounswe/bounswe2015group2/wiki/Meeting14)
    * [Meeting 13 - Week 12 (05.05.2015)](https://github.com/bounswe/bounswe2015group2/wiki/Meeting13)
