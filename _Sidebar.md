@@ -51,5 +51,6 @@ The guiding page of our project.
    * [Sıla Güler](https://github.com/bounswe2015group2/bounswe2015group2/wiki/SilaGuler)
    * [Uğur Tombul](https://github.com/bounswe2015group2/bounswe2015group2/wiki/U%C4%9Fur-Tombul)
    * [Öykü Yılmaz](https://github.com/bounswe2015group2/bounswe2015group2/wiki/OykuYilmaz)
+   * [Cafer Tayyar Yörük](https://github.com/bounswe/bounswe2015group2/wiki/CaferTayyarY%C3%B6r%C3%BCk)
  * Others
    * [Mathematical Operations](https://github.com/bounswe/bounswe2015group2/wiki/Mathematical-Operations)
