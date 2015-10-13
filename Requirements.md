@@ -50,21 +50,28 @@ This project is an awareness tool and nutritional assistant for its users while 
     * 1.2.1. Individuals
       * 1.2.1.1. Registered individuals shall be able to do the functionalities of unregistered users stated with 1.1.1 and 1.1.2 items. 
       * 1.2.1.2. Individuals shall be provided with filtered results according to their preferences when they make a search.
-      * 1.2.1.3. Individuals shall be able to follow other users.
+      * 1.2.1.3. Individuals shall be able to follow other users to see their shared recipes on home page.
       * 1.2.1.4. Individuals shall be able to comment each others posts.
       * 1.2.1.5. Individuals shall be able to specify their food preferences, such as allergies, dietary restrictions, dislikes.
       * 1.2.1.6. Individuals shall see their preferred food.
       * 1.2.1.7. Individuals shall be able to disable their preferences to make specific searches.
-      * 1.2.1.8. Individuals shall be able to add items of interest such as ingredients, ready food and recipes to their favorite recipes
+      * 1.2.1.8. Individuals shall be able to add items of interest such as ingredients, ready food and recipes to their favourite recipes
       * 1.2.1.9. Individuals shall be able to provide recipes.
       * 1.2.1.10. Individuals shall be able to track their nutritional intake by providing a list of what they have eaten. 
-      * 1.2.1.11. Individuals shall be able to provide semantic tags for recipes.
+      * 1.2.1.11. Individuals shall be able to provide semantic tags for recipes. 
+      * 1.2.1.12. Individuals shall be able to receive recommendations for recipes, menus and people, on their home page.
+      * 1.2.1.13. Individuals shall be able to construct relationship between semantic tags by using ":" 
+symbol which represents a connection among two semantic tags.   
+      * 1.2.1.14. Individuals shall be able to like recipes shared by other users.
+      * 1.2.1.15. Individuals shall be able to make decision whether to isolate food-related informations, recipes etc. provided by themselves from another user upon their decisions.
+ 
     * 1.2.2. Institutions
       * 1.2.2.1. The Institutions shall give nutrition information about the food that they are serving.
       * 1.2.2.2. Institutions shall be able to provide recipes.
-      * 1.2.2.3. Institutions shall be able to publish menus linked to the nutritional information.
+      * 1.2.2.3. Institutions shall be able to publish menus in two different forms: daily and fixed.
       * 1.2.2.4. Institutions shall be able to follow other users.
       * 1.2.2.5. Institutions shall be able to comment on other posts.
+
 * 2. System Requirements
   * 2.1. Functional Requirements
     * 2.1.1. The system shall have a filtering system for food restrictions working.
@@ -78,8 +85,7 @@ This project is an awareness tool and nutritional assistant for its users while 
     * 2.1.9. The system shall provide institutions with reports that provide user feedback associated with the food they provide.
   * 2.2. Non-Functional Requirements
     * 2.2.1. Security
-      * 2.2.1.1. The system shall enable its user to make decision whether to isolate food-related informations, recipes etc. provided by themselves from another user upon their decisions.
-      * 2.2.1.2. The system shall assure the safety of the credentials of the users, provided that even developers or administrators of the project are not able to access credentials’ data.
+      * 2.2.1.1. The system shall assure the safety of the credentials of the users by using a hashing algorithm.
     * 2.2.2. Usability
       * 2.2.2.1. The system shall be easily used by users who are older than 16 years old.
     * 2.2.3 Portability
