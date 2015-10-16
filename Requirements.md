@@ -60,7 +60,7 @@ This project is an awareness tool and nutritional assistant for its users while 
       * 1.2.1.10. Individuals shall be able to track their nutritional intake by providing a list of what they have eaten. 
       * 1.2.1.11. Individuals shall be able to provide semantic tags for recipes. 
       * 1.2.1.12. Individuals shall be able to receive recommendations for recipes, menus and people, on their home page.
-      * 1.2.1.12. Individuals shall be able to construct relationship between semantic tags by using ":" 
+      * 1.2.1.13. Individuals shall be able to construct relationship between semantic tags by using ":" 
       symbol which represents a connection among two semantic tags.
       * 1.2.1.14. Individuals shall be able to like recipes shared by other users.
       * 1.2.1.15. Individuals shall be able to make decision whether to isolate food-related informations, recipes etc. provided by themselves from another user upon their decisions.
