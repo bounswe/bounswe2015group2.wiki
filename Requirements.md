@@ -64,7 +64,6 @@ This project is an awareness tool and nutritional assistant for its users while 
       symbol which represents a connection among two semantic tags.
       * 1.2.1.14. Individuals shall be able to like recipes shared by other users.
       * 1.2.1.15. Individuals shall be able to make decision whether to isolate food-related informations, recipes etc. provided by themselves from another user upon their decisions.
- 
     * 1.2.2. Institutions
       * 1.2.2.1. The Institutions shall give nutrition information about the food that they are serving.
       * 1.2.2.2. Institutions shall be able to provide recipes.
