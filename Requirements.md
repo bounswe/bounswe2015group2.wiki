@@ -72,7 +72,7 @@ symbol which represents a connection among two semantic tags.
       * 1.2.2.4. Institutions shall be able to follow other users.
       * 1.2.2.5. Institutions shall be able to comment on other posts.
 
-* 2. System Requirements
+2. System Requirements
   * 2.1. Functional Requirements
     * 2.1.1. The system shall have a filtering system for food restrictions working.
     * 2.1.2. The system shall only enable a user to make a contribution after he or she is logged in.
