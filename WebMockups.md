@@ -27,7 +27,7 @@ Below there exist different web mockups for Acıktım
 ![](http://4.1m.yt/1wAHn_46U.png)
 
 **1.9.She clicks to see daily menu button**
-![](http://4.1m.yt/qyljELtri.png)
+![](http://1.1m.yt/e5UI4StG.png)
 
 **1.10.After she went to one of the restaurants that she searches for the menus, she would like to rate the restaurant because she loved the food they served and she tought the place is very clean**
 ![](http://4.1m.yt/OlrM8h-bF.png)
