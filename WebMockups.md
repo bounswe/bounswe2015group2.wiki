@@ -30,19 +30,19 @@ Below there exist different web mockups for Acıktım
 ![](http://4.1m.yt/qyljELtri.png)
 
 **1.10.After she went to one of the restaurants that she searches for the menus, she would like to rate the restaurant because she loved the food they served and she tought the place is very clean**
-![](http://4.1m.yt/GLcLCjb3V.png)
+![](http://4.1m.yt/OlrM8h-bF.png)
 
 **1.11.Besides rating, she would like to give a comment for the restaurant about the points that they can improve themselves**
-![](http://4.1m.yt/KwLg2P_Go.png)
+![](http://4.1m.yt/vljFaVbgU.png)
 
 **1.12.In order to update preferences or see daily nutrient intake, she opens her profile page**
 ![](http://4.1m.yt/vPEimUgnm.png)
 
 **1.13.By clicking see nutrient intake button, she opens Nutrient Intake Page**
-![](http://4.1m.yt/pFRPmkOHn.png)
+![](http://4.1m.yt/HgVdNja2t.png)
 
 **1.14.To see or update the previous recipes she provided with to the website, she opens my recipes page**
-![](http://4.1m.yt/jPww1h41g.png)
+![](http://4.1m.yt/rVQ7MQWv6.png)
 
 **1.15.To update her profile information, she clicks to settings text. Then, she changes her information**
 ![](http://4.1m.yt/VrlMGrB1.png)
