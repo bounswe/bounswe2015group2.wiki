@@ -18,12 +18,11 @@ The guiding page of our project.
    * [Class Diagram](https://github.com/bounswe2015group2/bounswe2015group2/wiki/ClassDiagram)
    * [Activity Diagram] (https://github.com/bounswe/bounswe2015group2/wiki/Activity-Diagram)
  * Research Topics
-   * [Building Android Application]
- * Tutorails
-   * [Project Setup Tutorial for Android Devs](https://github.com/bounswe/bounswe2015group2/wiki/Project-Setup-Tutorial-For-Android-Devs)
-(https://github.com/bounswe2015group2/bounswe2015group2/wiki/BuildingAndroidApplication)
+   * [Building Android Application] (https://github.com/bounswe/bounswe2015group2/wiki/BuildingAndroidApplication)
    * [Crowd Sourcing](https://github.com/bounswe2015group2/bounswe2015group2/wiki/CROWDSOURCING)
    * [Semantic Tagging and Searching](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Semantic-Tagging-and-Searching)
+ * Tutorials
+   * [Project Setup Tutorial for Android Devs] (https://github.com/bounswe/bounswe2015group2/wiki/Project-Setup-Tutorial-For-Android-Devs)
  * Meeting Notes
    * [Team Meeting (20.10.2015)] (https://github.com/bounswe/bounswe2015group2/wiki/Team-Meeting-(20.10.2015))
    * [Customer Meeting 1 - Week 2 of Term 2 (08.10.2015)] (https://github.com/bounswe/bounswe2015group2/wiki/Customer-Meeting-1)
