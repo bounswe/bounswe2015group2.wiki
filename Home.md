@@ -1,6 +1,6 @@
 Welcome to the bounswe2015group2 wiki!
 
-This is a page for the course CMPE 352 taught in Boğaziçi University. We are Group 2.
+This is a page for the course CMPE 352/451 taught in Boğaziçi University. We are Group 2.
 # Project Description
 
 [[http://i.imgur.com/7ItYRfh.jpg]]
