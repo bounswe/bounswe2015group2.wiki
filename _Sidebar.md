@@ -9,7 +9,6 @@ The guiding page of our project.
    * [Use Cases](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Use-Cases) 
    * [Test Cases](https://github.com/bounswe2015group2/bounswe2015group2/wiki/TestCases)
    * [Project Plan](https://docs.google.com/spreadsheets/d/16IWXLSDVzsE0KQKX9t6HP7puUhmFKOI5ui79xrE3X_g/edit#gid=0)
-# https://drive.google.com/file/d/0Bzn4MSUreJAiZ2J1eVd1Y0NOZU0/view?usp=sharing
    * [RAM](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Responsiblity-Assignment-Matrix)
  * Mockups
    * [Web Mockups (UPDATED)](https://github.com/bounswe2015group2/bounswe2015group2/wiki/WebMockups)
