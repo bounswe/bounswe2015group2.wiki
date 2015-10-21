@@ -20,7 +20,7 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 * [RAM](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Responsiblity-Assignment-Matrix)
 
 # Mockups
-* [Web Mockups](https://github.com/bounswe2015group2/bounswe2015group2/wiki/WebMockups)
+* [Web Mockups (UPDATED)](https://github.com/bounswe2015group2/bounswe2015group2/wiki/WebMockups)
 * [Mobile Mockups](https://github.com/bounswe2015group2/bounswe2015group2/wiki/MobileMockups)
 
 # Diagrams
