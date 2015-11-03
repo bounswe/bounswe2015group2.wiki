@@ -47,13 +47,15 @@ This project is an awareness tool and nutritional assistant for its users while 
     * 1.1.1. Individuals shall be able to do search with advanced search options with tags including meals, and ingredients (e.g. carbohydrate level, fat level, protein level, vitamin level, mineral level etc.)
     * 1.1.2 Individuals shall be able to search for consumers, providers, recipes and menus.
     * 1.1.3 Individuals shall be able to search using semantic tags.
+    * 1.1.4 Individuals shall be able to register to website by username and password.
   * 1.2. Registered Users
     * 1.2.1. Individuals
       * 1.2.1.1. Registered individuals shall be able to do the functionalities of unregistered users stated with 1.1.1 and 1.1.2 items. 
       * 1.2.1.2. Individuals shall be provided with filtered results according to their preferences when they make a search.
       * 1.2.1.3. Individuals shall be able to follow other users to see their shared recipes on home page.
       * 1.2.1.4. Individuals shall be able to comment each others posts.
-      * 1.2.1.5. Individuals shall be able to specify their food preferences, such as allergies, dietary restrictions, dislikes.
+      * 1.2.1.5. Individuals shall be able to specify their food preferences, such as allergies, dietary 
+restrictions, dislikes.
       * 1.2.1.6. Individuals shall see their preferred food.
       * 1.2.1.7. Individuals shall be able to disable their preferences to make specific searches.
       * 1.2.1.8. Individuals shall be able to add items of interest such as ingredients, ready food and recipes to their favourite recipes
@@ -65,6 +67,7 @@ This project is an awareness tool and nutritional assistant for its users while 
       symbol which represents a connection among two semantic tags.
       * 1.2.1.14. Individuals shall be able to like recipes shared by other users.
       * 1.2.1.15. Individuals shall be able to make decision whether to isolate food-related informations, recipes etc. provided by themselves from another user upon their decisions.
+      * 1.2.1.5. Individuals shall be able to log in to website using their email and password.
     * 1.2.2. Institutions
       * 1.2.2.1. The Institutions shall give nutrition information about the food that they are serving.
       * 1.2.2.2. Institutions shall be able to provide recipes.
