@@ -1,7 +1,10 @@
-Welcome to the bounswe2015group2 wiki!
+[[http://4.1m.yt/QFAqcOFya.png]]
+
+Welcome to the bounswe2015group2's Acıktım wiki!
 
 This is a page for the course CMPE 352/451 taught in Boğaziçi University. We are Group 2.
 # Project Description
+
 
 [[http://i.imgur.com/7ItYRfh.jpg]]
 
