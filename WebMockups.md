@@ -6,10 +6,10 @@ Below there exist different web mockups for Acıktım
 ![](http://2.1m.yt/wxrBufJWF.png)
 
 **1.2.She decides to do advanced search by applying tags**
-![](http://2.1m.yt/IcfMkyEmv.png)
+![](http://3.1m.yt/7GvboyLho.png)
 
 **1.3.She realizes there is a sign up button at the right up side of the website, she wants to create an account**
-![](http://2.1m.yt/wvj-plCL.png)
+![](http://3.1m.yt/5ak7bsJ8P.png)
 
 **1.4.She would like to see the details of the recipe to cook for lunch and selects one of the search results. Then food/recipe detail page opens**
 ![](http://2.1m.yt/M34HJ4i7g.png)
