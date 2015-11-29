@@ -24,6 +24,7 @@ The guiding page of our project.
  * Tutorials
    * [Project Setup Tutorial for Android Devs] (https://github.com/bounswe/bounswe2015group2/wiki/Project-Setup-Tutorial-For-Android-Devs)
  * Meeting Notes
+   * [Android Team Meeting (27.10.2015)](https://github.com/bounswe/bounswe2015group2/wiki/Android-Team-Meeting-(29.11.2015))
    * [Android Team Meeting (27.10.2015)](https://github.com/bounswe/bounswe2015group2/wiki/Android-Team-Meeting)
    * [Team Meeting (20.10.2015)] (https://github.com/bounswe/bounswe2015group2/wiki/Team-Meeting-(20.10.2015))
    * [Customer Meeting 1 - Week 2 of Term 2 (08.10.2015)] (https://github.com/bounswe/bounswe2015group2/wiki/Customer-Meeting-1)
