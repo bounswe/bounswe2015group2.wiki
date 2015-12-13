@@ -1,7 +1,9 @@
 Code review are assigned done in a circular fashion
 
 # Team 1 : Back-End Development
+M.Cenk Batman -> Deniz Baloğlu -> Onur Neşvat -> M.Cenk Batman
 
+- Here is the issue of the review request of Onur Neşvat, assigned to me. The review will be attached as a comment to the issue. https://github.com/bounswe/bounswe2015group2/issues/182
 # Team 2 : Android Development
 
 # Team 3 : Front-End Development
