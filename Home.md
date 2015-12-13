@@ -21,7 +21,7 @@ This project is an **awareness tool** and **nutritional assistant** for its user
 * [Test Cases](https://github.com/bounswe2015group2/bounswe2015group2/wiki/TestCases)
 * [Project Plan (UPDATED)](https://docs.google.com/spreadsheets/d/16IWXLSDVzsE0KQKX9t6HP7puUhmFKOI5ui79xrE3X_g/edit#gid=0)
 * [RAM](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Responsiblity-Assignment-Matrix)
-* [Code Reviews] (NEW)(https://github.com/bounswe2015group2/bounswe2015group2/wiki/Code-Reviews)
+* [Code Reviews (NEW)](https://github.com/bounswe2015group2/bounswe2015group2/wiki/Code-Reviews)
 
 # Mockups
 * [Web Mockups (UPDATED)](https://github.com/bounswe2015group2/bounswe2015group2/wiki/WebMockups)
