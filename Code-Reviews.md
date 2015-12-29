@@ -14,6 +14,4 @@ B. Mert Çotuk -> M. Onur Eken -> Barış Kaya -> Eren Söğüt -> B. Mert Çotu
 
 - Behlülcan Mert Çotuk: Here is the issue related to review of Onur Eken's code. The review is attached as a comment to the issue. https://github.com/bounswe/bounswe2015group2/issues/178
 - M. Onur Eken : Here is the issue related to review of Barış Kaya's code. The review is attached as a comment to the issue. https://github.com/bounswe/bounswe2015group2/issues/179 
-
-
-
+- Mehmet Eren Sögüt: Here is the issue related to review of Onur Eken's code. The review is attached as a comment to the issue. https://github.com/bounswe/bounswe2015group2/issues/183
